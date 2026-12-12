@@ -50,7 +50,7 @@ Content and personal details are kept apart from presentation. To change a link,
 
 3. Write in Markdown. Headings (`##`), lists, quotes, tables, code blocks with syntax highlighting and links all work. For an image with a caption, put the file in `public/images/thoughts/` and write:
    `![Alt text](/images/thoughts/photo.jpg "Caption")`
-4. Run `npm run dev` to preview. Drafts show up locally with a "Draft" label. `markdown-reference.md` shows every element.
+4. Run `npm run dev` to preview. Drafts show up locally with a "Draft" label.
 5. Delete the `draft: true` line, commit and push. The thought appears on /thoughts, the homepage, the RSS feed and the sitemap.
 
 Files starting with `_` are never published. HTML comments (`<!-- TODO -->`) are removed when the site is built, so private notes can stay in the content.
