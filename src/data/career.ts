@@ -20,6 +20,7 @@ export type Role = {
 export const introduction: string[] = [
   "I'm a software engineer with over six years of experience building and deploying software for enterprise customers, usually working directly with the people who will use it.",
   "Most of my work sits where engineering meets the customer: technical discovery, solution architecture, product decisions and then the hands-on work of shipping it. Lately that has meant AI-powered applications, retrieval-augmented generation and taking products from zero to one.",
+  "I'm a product geek at heart and an advocate of Jobs to be Done theory. I want to understand the how and why behind the products people use, so that what I build solves a real problem for the people using it.",
   "Before Squiz I worked in digital product management at L'Oréal Luxe Italy, and before that as a front-end developer at Deloitte, both in Milan. Today, alongside Squiz, I'm building HobbyMate as its only founder and engineer.",
 ];
 
@@ -47,9 +48,9 @@ export const roles: Role[] = [
     location: "Sydney",
     url: "https://www.squiz.net",
     summary: [
-      "At Squiz I work directly with enterprise and government customers, more than ten so far, including Gilbert + Tobin, the Parliament of New South Wales and Macquarie University. The job is to turn complicated business requirements into technical solutions and then into production software.",
+      "At Squiz I work directly with enterprise and government customers, more than ten so far, including Gilbert + Tobin, the Parliament of New South Wales and Macquarie University. The job is to turn complicated business requirements into technical solutions and then into production software. Much of it is for government and higher education, where platforms are public-facing and high-stakes, so accessibility and security are part of the brief, not an afterthought.",
       "I shipped a hybrid RAG conversational search product in React and TypeScript, with multi-turn conversations, WebSocket streaming and source citations. It's now used in six customer implementations and increased search engagement by 18%.",
-      "I also led the architecture of an AI-enabled solution for Stanford University's legacy component system, which cut the time editors need to deploy new components by 25%.",
+      "I've also helped shape the digital experience at Stanford University, Squiz's largest global client. I led the architecture of an AI-enabled solution for its legacy component system, which cut the time editors need to deploy new components by 25%.",
     ],
     details: [
       "Drove adoption of AI-assisted engineering workflows across enterprise projects and presented the practices to 30 engineers.",

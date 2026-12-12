@@ -10,9 +10,9 @@
 
 ## Italy
 
-I grew up in Venice, in the north-east of Italy.
+I was born and raised in Venice, surrounded by centuries of innovation: architecture, culture and engineering built to defy nature. That early exposure sparked a lasting fascination with how complex systems are designed, built and maintained.
 
-<!-- TODO(olmo): A paragraph about growing up in Venice. What was it like? A place, a habit, a person or a moment that shaped how you think. Keep it specific. -->
+<!-- TODO(olmo): Optional: one specific memory of Venice that shows this (a place, a moment, a person). Specifics beat summaries. -->
 
 I took my first computer science course at sixteen, and that was the start of it. I kept teaching myself on my own from there, one small project at a time.
 
@@ -40,15 +40,21 @@ Since then my work has moved between engineering, product and building things of
 
 ## What I care about
 
-I'm curious about how things work: technology, science, philosophy and human nature. I try to keep learning, and to think critically rather than settle into easy opinions.
+At my core, I'm a product geek. I'm fascinated by human behaviour, and especially by the how and why behind the products people use. That's why I'm an advocate of Jobs to be Done theory: understanding the job someone is really trying to get done is how you build tools that solve meaningful problems.
+
+More broadly, I'm curious about how things work: technology, science, philosophy and human nature. I try to keep learning, and to think critically rather than settle into easy opinions.
 
 I want to build things that matter to the people who use them. I'm interested in entrepreneurship and investing for the same reason: both reward patience and long-term thinking.
 
-<!-- TODO(olmo): Make this section yours. A belief you hold that most people don't, a question you keep returning to, or something you changed your mind about. -->
+<!-- TODO(olmo): Optional: a product you think nails (or misses) its job to be done, and why. One concrete example would make this section memorable. -->
 
 ## Outside work
 
-I play tennis and surf, and I like challenging myself physically. I've always been drawn to sports that put me in touch with nature: surfing, kayaking, rock climbing. I also enjoy making short films of those adventures.
+Curious by nature, I set out to see the world. Years of solo travel and competitive sports shaped my character: they made me more adaptable, clearer in my thinking and calmer under pressure.
+
+<!-- TODO(olmo): Where did you travel, and which sport did you compete in? Naming them makes this real. -->
+
+Today I play tennis and surf, and I still like challenging myself physically. I've always been drawn to sports that put me in touch with nature: surfing, kayaking, rock climbing. I also enjoy making short films of those adventures.
 
 <!-- TODO(olmo): Is there a link to the films (YouTube)? Add it here if you want it public. What does tennis or surfing give you that work doesn't? -->
 
