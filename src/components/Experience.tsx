@@ -1,0 +1,34 @@
+import type { Role } from "@/data/career";
+import styles from "./Experience.module.css";
+
+export function Experience({ role, headingLevel = 3 }: { role: Role; headingLevel?: 2 | 3 }) {
+  const Heading = `h${headingLevel}` as const;
+  return (
+    <article className={styles.role}>
+      <header className={styles.header}>
+        <Heading className={styles.company}>
+          {role.url ? <a href={role.url}>{role.company}</a> : role.company}
+        </Heading>
+        <p className="meta">
+          {role.title} · {role.location} ·{" "}
+          <span className={styles.dates}>
+            {role.start} – {role.end}
+          </span>
+        </p>
+      </header>
+      <div className="stack">
+        {role.summary.map((paragraph) => (
+          <p key={paragraph}>{paragraph}</p>
+        ))}
+      </div>
+      {role.details && (
+        <ul className={styles.details}>
+          {role.details.map((d) => (
+            <li key={d}>{d}</li>
+          ))}
+        </ul>
+      )}
+      {role.stack && <p className={`meta ${styles.stack}`}>{role.stack.join(", ")}</p>}
+    </article>
+  );
+}

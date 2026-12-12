@@ -1,0 +1,41 @@
+.role + .role {
+  margin-top: var(--space-5);
+}
+
+.header {
+  margin-bottom: var(--space-3);
+}
+
+.company {
+  font-size: var(--text-lg);
+}
+
+.company a {
+  color: inherit;
+  text-decoration-color: var(--rule);
+}
+
+.company a:hover {
+  color: var(--accent);
+}
+
+.dates {
+  white-space: nowrap;
+}
+
+.details {
+  margin: var(--space-3) 0 0;
+  padding-left: 1.25em;
+}
+
+.details li + li {
+  margin-top: var(--space-2);
+}
+
+.details li::marker {
+  color: var(--muted);
+}
+
+.stack {
+  margin-top: var(--space-3);
+}

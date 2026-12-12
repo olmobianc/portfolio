@@ -1,0 +1,29 @@
+.school {
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-1);
+}
+
+.toolkit {
+  margin: 0;
+}
+
+.toolkit > div + div {
+  margin-top: var(--space-3);
+}
+
+.toolkit dd {
+  margin: 0;
+}
+
+@media (min-width: 40rem) {
+  .toolkit > div {
+    display: grid;
+    grid-template-columns: 12rem 1fr;
+    gap: var(--space-4);
+    align-items: baseline;
+  }
+}
+
+.closing {
+  margin-top: var(--space-6);
+}
