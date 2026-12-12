@@ -3,7 +3,7 @@ import path from "node:path";
 import Image from "next/image";
 import { markdownToHtml } from "@/lib/markdown";
 import { pageMetadata } from "@/lib/metadata";
-import waterfall from "../../../public/images/waterfall.jpg";
+import venice from "../../../public/images/venice-lagoon.jpg";
 
 export const metadata = pageMetadata({
   title: "Story",
@@ -24,8 +24,8 @@ export default async function StoryPage() {
 
       <figure className="page-figure">
         <Image
-          src={waterfall}
-          alt="Olmo, seen from behind, sitting on a rock at the top of a waterfall in a forested mountain valley"
+          src={venice}
+          alt="The Venice skyline silhouetted against an orange sunset across the lagoon, with a motorboat passing between wooden channel markers"
           sizes="(min-width: 46rem) 42rem, 100vw"
           placeholder="blur"
           priority
