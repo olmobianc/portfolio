@@ -34,7 +34,7 @@ export default function Home() {
       <section className={styles.intro} aria-labelledby="intro-title">
         <Image
           src={portrait}
-          alt="Olmo smiling on a balcony above the Grand Canal in Venice at dusk"
+          alt="Olmo Biancardi smiling, wearing a navy polo shirt"
           width={88}
           height={88}
           priority
