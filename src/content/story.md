@@ -107,6 +107,7 @@ A few that have stayed with me:
 - *Into the Wild*, Sean Penn (2007)
 - *Soul*, Pete Docter and Kemp Powers (2020)
 - *The Social Network*, David Fincher (2010)
+- *Anora*, Sean Baker (2024)
 
 ### Video games
 
