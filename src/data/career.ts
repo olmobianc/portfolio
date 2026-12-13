@@ -41,7 +41,7 @@ export const hobbymate: Role = {
 export const roles: Role[] = [
   {
     company: "Squiz",
-    title: "Software Engineer",
+    title: "Software Engineer / Forward Deployed Engineer",
     start: "Apr 2022",
     end: "Present",
     location: "Sydney",
