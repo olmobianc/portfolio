@@ -98,6 +98,7 @@ A few that have stayed with me:
 - *Zodiac*, David Fincher (2007)
 - *Totò, Peppino e la… malafemmina* (*Toto, Peppino, and the Hussy*), Camillo Mastrocinque (1956)
 - *WALL·E*, Andrew Stanton (2008)
+- *Battle Royale*, Kinji Fukasaku (2000)
 
 ### Video games
 
