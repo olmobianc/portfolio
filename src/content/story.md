@@ -87,6 +87,8 @@ A few that have stayed with me:
 - *Chungking Express*, Wong Kar-wai (1994)
 - *The Darjeeling Limited*, Wes Anderson (2007)
 - *The Hateful Eight*, Quentin Tarantino (2015)
+- *Her*, Spike Jonze (2013)
+- *Zodiac*, David Fincher (2007)
 
 ### Video games
 
