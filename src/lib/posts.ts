@@ -67,7 +67,8 @@ export function getPosts(): PostMeta[] {
   return postFiles()
     .map((f) => readFile(f).meta)
     .filter((p) => showDrafts || !p.draft)
-    .sort((a, b) => (a.date < b.date ? 1 : -1));
+    // Newest first; posts on the same day are ordered by title.
+    .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
 }
 
 export async function getPost(slug: string): Promise<Post | null> {

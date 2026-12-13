@@ -1,6 +1,6 @@
 ---
 title: "What AI changes about software engineering"
-date: 2026-12-12
+date: 2026-12-13
 description: "What happens to the role of the engineer when writing code becomes substantially cheaper."
 topic: "Engineering"
 ---

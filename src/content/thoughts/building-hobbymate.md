@@ -1,6 +1,6 @@
 ---
 title: "Building HobbyMate: from idea to reality"
-date: 2026-12-12
+date: 2026-12-13
 description: "Everyone has something they could teach and something they would like to learn."
 topic: "Building"
 ---
