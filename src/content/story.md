@@ -70,12 +70,12 @@ A few that have stayed with me:
 
 ### Films
 
-- *Interstellar*
-- *Gattaca*
-- *Oldboy*
-- *Memento*
-- *Solaris*
-- *Triangle of Sadness*
+- *Interstellar*, Christopher Nolan (2014)
+- *Gattaca*, Andrew Niccol (1997)
+- *Oldboy*, Park Chan-wook (2003)
+- *Memento*, Christopher Nolan (2000)
+- *Solaris*, Andrei Tarkovsky (1972)
+- *Triangle of Sadness*, Ruben Östlund (2022)
 
 ### Video games
 
