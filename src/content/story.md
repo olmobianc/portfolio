@@ -104,5 +104,7 @@ A few that have stayed with me:
 - *The Witness*, Jonathan Blow (2016)
 - *The Stanley Parable*, Davey Wreden and William Pugh (2013)
 - *Oblivion*, Bethesda Game Studios (2006)
+- *Kingdom Hearts II*, Square Enix (2005)
+- *Limbo*, Playdead (2010)
 
 <!-- TODO(olmo): One line on why each stayed with you would make this list much more interesting. Add more over time. -->
