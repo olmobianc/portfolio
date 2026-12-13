@@ -13,17 +13,15 @@ The more I learn about the underlying architecture of large language models, the
 
 ## Attention Is All You Need
 
-In June 2017, eight researchers published a paper titled [Attention Is All You Need](https://arxiv.org/abs/1706.03762). It introduced the Transformer architecture, originally conceived to improve machine translation, replacing recurrent processing with an architecture centred around attention mechanisms.
+In June 2017, eight researchers published a paper titled [Attention Is All You Need](https://arxiv.org/abs/1706.03762). It introduced the Transformer architecture, originally conceived for machine translation, replacing recurrent processing with an architecture centred around attention mechanisms.
 
 I wonder whether its authors could have anticipated the extent to which their work would influence the technological direction of humanity.
 
 What fascinates me about large language models is the journey from something as fundamental as numerical computation to something that resembles intelligence.
 
-Language is broken down into tokens. These tokens are mapped to high-dimensional vectors through embeddings, and relationships between them are processed across successive layers of a neural network. Through attention mechanisms, a model learns to capture contextual relationships within a sequence.
+Language is broken down into tokens. These tokens are mapped to high-dimensional vectors through embeddings, and relationships between them are processed across successive layers of a neural network. Through attention mechanisms, a model can incorporate contextual information when constructing its internal representations.
 
 The idea of representing language geometrically is particularly beautiful to me. Words and concepts, things we ordinarily associate with human cognition, can acquire numerical representations whose relationships reflect aspects of their meaning.
-
-A considerable part of human knowledge can, in some sense, be represented through mathematical structures operating in spaces of thousands of dimensions.
 
 And from a training objective as apparently modest as predicting the next token, at sufficient scale, we obtain systems capable of writing software, interpreting literature, solving mathematical problems and engaging in sophisticated philosophical conversations.
 
@@ -69,6 +67,36 @@ I suspect we will see some of the most interesting software emerge from individu
 
 Of course, the ability to create a product does not imply the ability to create a good one. Understanding human behaviour, identifying genuine problems and exercising good product judgement remain difficult. If anything, these qualities become more consequential when implementation is increasingly accessible.
 
+## Human-computer symbiosis
+
+In 1960, J.C.R. Licklider published an essay titled [Man-Computer Symbiosis](https://groups.csail.mit.edu/medg/people/psz/Licklider.html), in which he envisioned a relationship between humans and computers that would combine the complementary capabilities of both.
+
+More than six decades later, I find his perspective particularly relevant.
+
+Much of the contemporary discourse surrounding artificial intelligence revolves around substitution. Which professions will disappear? Which human capabilities will become obsolete? How long before machines can perform the majority of intellectual work?
+
+These are legitimate questions, but I find the alternative perspective considerably more interesting: what becomes possible when human intelligence is augmented by artificial intelligence?
+
+There is an enormous amount of creative energy that never materialises into anything tangible. People abandon ideas because they lack the technical knowledge, the financial resources, the time or simply the means to get started.
+
+How many potentially wonderful products, books, films, scientific hypotheses and video games have never existed because the distance between imagining them and creating them was too great?
+
+I suspect the answer is rather depressing.
+
+One of the things I appreciate most about working with AI is the ability to explore ideas without immediately committing to the considerable effort that would previously have been required to materialise them.
+
+As an engineer, I can experiment with several architectural approaches before deciding which one deserves further investigation. As a founder, I can turn an abstract product idea into something tangible enough to evaluate. As someone who enjoys writing, I can articulate an incomplete thought, examine it from different perspectives and gradually develop it into something more coherent.
+
+The creative process becomes more iterative. The cost of experimentation decreases, and with it, some of the reluctance to explore unconventional ideas.
+
+I find the concept of assistive creativity particularly compelling. Imagine an individual with an extraordinary imagination but little experience in game development, animation or music production. Their inability to master several distinct technical disciplines may no longer prevent them from expressing that imagination.
+
+This does not necessarily diminish the value of craftsmanship. Learning a discipline deeply will remain rewarding, and expertise will continue to influence the quality of what people produce. But there is a meaningful difference between appreciating craftsmanship and requiring everyone to master it before they are allowed to create.
+
+Nor do I believe that an abundance of generated content automatically translates into an abundance of meaningful creativity. Taste, originality and judgement will remain essential. Having a thousand possible ideas is of little value if you cannot recognise the one worth pursuing.
+
+What interests me about Licklider's vision is that the relationship between humans and machines need not be understood exclusively through competition. There is room for a genuinely productive partnership, one in which computational capabilities complement human imagination, curiosity and intent.
+
 ## Beyond our current imagination
 
 I am equally fascinated by what might happen at the intersection of artificial intelligence and other developing technologies, particularly quantum computing.
@@ -103,4 +131,13 @@ Human beings discovered how to manipulate electricity, developed semiconductor t
 
 All of this happened within a remarkably short period of our existence as a species.
 
-I find it difficult not to be fascinated by what might come next.
+I am optimistic about what happens when we make sophisticated instruments of creation available to a much larger portion of humanity. Human imagination has never been particularly scarce. The means to express it have.
+
+I am genuinely curious to see what people will create when that constraint begins to disappear.
+
+---
+
+*Further reading:*
+
+- [Attention Is All You Need](https://arxiv.org/abs/1706.03762) — Vaswani et al., 2017
+- [Man-Computer Symbiosis](https://groups.csail.mit.edu/medg/people/psz/Licklider.html) — J.C.R. Licklider, 1960
