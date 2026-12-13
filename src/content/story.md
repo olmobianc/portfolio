@@ -101,6 +101,8 @@ A few that have stayed with me:
 - *Battle Royale*, Kinji Fukasaku (2000)
 - *No Other Choice*, Park Chan-wook (2025)
 - *Goodfellas*, Martin Scorsese (1990)
+- *Whiplash*, Damien Chazelle (2014)
+- *Parasite*, Bong Joon-ho (2019)
 
 ### Video games
 
