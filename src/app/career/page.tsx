@@ -64,17 +64,11 @@ export default function CareerPage() {
         </dl>
       </section>
 
-      <p className={`meta ${styles.closing}`}>
-        {site.resumePath && (
-          <>
-            <a href={site.resumePath}>Download my résumé (PDF)</a>
-            {" · "}
-          </>
-        )}
-        <a href={site.social.linkedin}>LinkedIn</a>
-        {" · "}
-        <a href={`mailto:${site.email}`}>{site.email}</a>
-      </p>
+      {site.resumePath && (
+        <p className={`meta ${styles.closing}`}>
+          <a href={site.resumePath}>Download my résumé (PDF)</a>
+        </p>
+      )}
     </>
   );
 }
