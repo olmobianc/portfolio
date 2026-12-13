@@ -20,27 +20,27 @@ I took my first computer science course at sixteen, and that was the start of it
 
 ## Milan, Italy
 
-I studied Engineering of Computing Systems at Politecnico di Milano, from 2015 to 2019. It taught me to model messy problems before trying to solve them, and gave me a foundation that reaches well beyond software: automation, telecommunications, electronics.
+I studied Engineering of Computing Systems at [Politecnico di Milano](https://www.polimi.it/en), from 2015 to 2019. It taught me to model messy problems before trying to solve them, and gave me a foundation that reaches well beyond software: automation, telecommunications, electronics.
 
 <!-- TODO(olmo): Confirm or rewrite the sentence above in your own words. Was there a course, professor or project that mattered most? -->
 
-After graduating I started as a front-end developer at Deloitte, building e-commerce sites for Italian fashion and luxury brands. Then I moved into product management at L'Oréal Luxe, owning digital products for brands like Kiehl's, Lancôme and Yves Saint Laurent. Going from writing the code to deciding what should be built changed how I think about engineering: the hard part is usually understanding the problem, not writing the solution.
+After graduating I started as a front-end developer at [Deloitte](https://www.deloitte.com), building e-commerce sites for Italian fashion and luxury brands. Then I moved into product management at [L'Oréal Luxe](https://www.loreal.com), owning digital products for brands like Kiehl's, Lancôme and Yves Saint Laurent. Going from writing the code to deciding what should be built changed how I think about engineering: the hard part is usually understanding the problem, not writing the solution.
 
 <!-- TODO(olmo): Confirm the last sentence reflects what you actually learned. Replace it if not. -->
 
 ## Sydney, Australia
 
-In 2022 I moved from Italy to Australia, and started as a software engineer at Squiz in Sydney.
+In 2022 I moved from Italy to Australia, and started as a software engineer at [Squiz](https://www.squiz.net) in Sydney.
 
 <!-- TODO(olmo): Why Australia? What was the move like, and what surprised you? This is probably the heart of the story. -->
 
-Since then my work has moved between engineering, product and building things of my own. At Squiz I work directly with customers and lately spend a lot of time on AI-powered software. In 2026 I started HobbyMate, a skill-exchange platform I'm building on my own, from the first line of code to the go-to-market plan.
+Since then my work has moved between engineering, product and building things of my own. At Squiz I work directly with customers and lately spend a lot of time on AI-powered software. In 2026 I started [HobbyMate](https://www.heyhobbymate.com), a skill-exchange platform I'm building on my own, from the first line of code to the go-to-market plan.
 
 <!-- TODO(olmo): Why HobbyMate? Where did the idea come from? -->
 
 ## What I care about
 
-At my core, I'm a product geek. I'm fascinated by human behaviour, and especially by the how and why behind the products people use. That's why I'm an advocate of Jobs to be Done theory: understanding the job someone is really trying to get done is how you build tools that solve meaningful problems.
+At my core, I'm a product geek. I'm fascinated by human behaviour, and especially by the how and why behind the products people use. That's why I'm an advocate of [Jobs to be Done](https://www.christenseninstitute.org/theory/jobs-to-be-done/) theory: understanding the job someone is really trying to get done is how you build tools that solve meaningful problems.
 
 More broadly, I'm curious about how things work: technology, science, philosophy and human nature. I try to keep learning, and to think critically rather than settle into easy opinions.
 
