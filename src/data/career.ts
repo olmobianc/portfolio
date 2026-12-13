@@ -34,7 +34,6 @@ export const hobbymate: Role = {
   summary: [
     "HobbyMate is a location-based skill-exchange platform. The idea is simple: people near you know things you want to learn, and you know things they want to learn. HobbyMate helps them find each other through shared interests and hobbies.",
     "I founded it and built it from zero to one on my own. That means owning the product vision, roadmap and go-to-market strategy as much as the solution architecture, the database design and the full-stack code, then deploying it, monitoring it in production and watching how people actually use it.",
-    "Some of the more interesting engineering is in the map: geolocation-based matching to surface relevant people nearby, and map clustering so a dense city still reads clearly.",
   ],
   stack: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Mapbox GL", "Vercel"],
 };
