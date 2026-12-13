@@ -43,7 +43,7 @@ What problem am I solving? Who am I solving it for? What should the product look
 
 Then there are the technical questions: database architecture, authentication, geolocation, recommendation logic, deployment and everything else required to turn an idea into functioning software.
 
-My previous experience in product management at L'Oréal has been surprisingly relevant. Building a product requires switching constantly between understanding the user, thinking about the business and dealing with the realities of implementation.
+My previous experience in [product management at L'Oréal](/career) has been surprisingly relevant. Building a product requires switching constantly between understanding the user, thinking about the business and dealing with the realities of implementation.
 
 Having the ability to work across those areas is something I have come to appreciate enormously.
 

@@ -13,13 +13,13 @@ The more I learn about the underlying architecture of large language models, the
 
 ## Attention Is All You Need
 
-In June 2017, eight researchers published a paper titled [Attention Is All You Need](https://arxiv.org/abs/1706.03762). It introduced the Transformer architecture, originally conceived for machine translation, replacing recurrent processing with an architecture centred around attention mechanisms.
+In June 2017, eight researchers published a paper titled [Attention Is All You Need](https://arxiv.org/abs/1706.03762). It introduced the [Transformer](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)) architecture, originally conceived for machine translation, replacing recurrent processing with an architecture centred around attention mechanisms.
 
 I wonder whether its authors could have anticipated the extent to which their work would influence the technological direction of humanity.
 
 What fascinates me about large language models is the journey from something as fundamental as numerical computation to something that resembles intelligence.
 
-Language is broken down into tokens. These tokens are mapped to high-dimensional vectors through embeddings, and relationships between them are processed across successive layers of a neural network. Through attention mechanisms, a model can incorporate contextual information when constructing its internal representations.
+Language is broken down into tokens. These tokens are mapped to high-dimensional vectors through [embeddings](https://en.wikipedia.org/wiki/Word_embedding), and relationships between them are processed across successive layers of a neural network. Through attention mechanisms, a model can incorporate contextual information when constructing its internal representations.
 
 The idea of representing language geometrically is particularly beautiful to me. Words and concepts, things we ordinarily associate with human cognition, can acquire numerical representations whose relationships reflect aspects of their meaning.
 
@@ -57,7 +57,7 @@ A product manager with sufficient technical curiosity can now build a working pr
 
 I don't necessarily think these professions will disappear. I do think their boundaries will become considerably more fluid.
 
-Building HobbyMate has given me a personal appreciation of this transformation. As a sole founder, I can move between product strategy, interface design, database architecture and software implementation within the same afternoon.
+Building [HobbyMate](/thoughts/building-hobbymate) has given me a personal appreciation of this transformation. As a sole founder, I can move between product strategy, interface design, database architecture and software implementation within the same afternoon.
 
 The economics of building software as an individual have changed considerably.
 
@@ -99,7 +99,7 @@ What interests me about Licklider's vision is that the relationship between huma
 
 ## Beyond our current imagination
 
-I am equally fascinated by what might happen at the intersection of artificial intelligence and other developing technologies, particularly quantum computing.
+I am equally fascinated by what might happen at the intersection of artificial intelligence and other developing technologies, particularly [quantum computing](https://en.wikipedia.org/wiki/Quantum_computing).
 
 Quantum mechanics is already a rather uncomfortable subject for human intuition. Superposition, entanglement and the probabilistic nature of quantum measurement challenge the way we ordinarily understand physical reality.
 

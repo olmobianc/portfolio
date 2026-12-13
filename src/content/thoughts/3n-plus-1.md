@@ -7,7 +7,7 @@ topic: "Mathematics"
 
 There is a mathematical problem I occasionally find myself returning to, although I cannot quite explain why it fascinates me as much as it does.
 
-It is known as the Collatz conjecture, or simply the 3n + 1 problem.
+It is known as the [Collatz conjecture](https://en.wikipedia.org/wiki/Collatz_conjecture), or simply the 3n + 1 problem.
 
 Take any positive integer. If it is even, divide it by two. If it is odd, multiply it by three and add one. Repeat the process indefinitely.
 
@@ -61,7 +61,7 @@ There is something intellectually uncompromising about that.
 
 ## The limits of intelligence
 
-In 2019, Terence Tao, one of the most accomplished mathematicians of our time, published a significant partial result concerning the conjecture. His work established that, in a precise mathematical sense, almost all starting values eventually reach relatively small numbers.
+In 2019, [Terence Tao](https://en.wikipedia.org/wiki/Terence_Tao), one of the most accomplished mathematicians of our time, published a significant partial result concerning the conjecture. His work established that, in a precise mathematical sense, almost all starting values eventually reach relatively small numbers.
 
 It was a remarkable achievement, but it was not a proof.
 
