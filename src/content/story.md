@@ -69,6 +69,8 @@ A few that have stayed with me:
 - *Crime and Punishment*, Fyodor Dostoevsky (1866)
 - *Heart of Darkness*, Joseph Conrad (1899)
 - *Candide*, Voltaire (1759)
+- *The Picture of Dorian Gray*, Oscar Wilde (1890)
+- *Animal Farm*, George Orwell (1945)
 
 ### Films
 
