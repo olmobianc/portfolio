@@ -106,6 +106,7 @@ A few that have stayed with me:
 - *Everything Everywhere All at Once*, Daniel Kwan and Daniel Scheinert (2022)
 - *Into the Wild*, Sean Penn (2007)
 - *Soul*, Pete Docter and Kemp Powers (2020)
+- *The Social Network*, David Fincher (2010)
 
 ### Video games
 
