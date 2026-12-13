@@ -90,6 +90,7 @@ A few that have stayed with me:
 - *Her*, Spike Jonze (2013)
 - *Zodiac*, David Fincher (2007)
 - *Totò, Peppino e la… malafemmina* (*Toto, Peppino, and the Hussy*), Camillo Mastrocinque (1956)
+- *WALL·E*, Andrew Stanton (2008)
 
 ### Video games
 
