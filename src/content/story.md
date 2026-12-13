@@ -103,6 +103,7 @@ A few that have stayed with me:
 - *Goodfellas*, Martin Scorsese (1990)
 - *Whiplash*, Damien Chazelle (2014)
 - *Parasite*, Bong Joon-ho (2019)
+- *Everything Everywhere All at Once*, Daniel Kwan and Daniel Scheinert (2022)
 
 ### Video games
 
