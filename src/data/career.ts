@@ -47,7 +47,7 @@ export const roles: Role[] = [
     location: "Sydney",
     url: "https://www.squiz.net",
     summary: [
-      "At Squiz I work directly with enterprise and government customers, more than ten so far, including Gilbert + Tobin, the Parliament of New South Wales and Macquarie University. The job is to turn complicated business requirements into technical solutions and then into production software. Much of it is for government and higher education, where platforms are public-facing and high-stakes, so accessibility and security are part of the brief, not an afterthought.",
+      "At Squiz I embed directly with enterprise and government customers, more than ten so far, including Gilbert + Tobin, the Parliament of New South Wales and Macquarie University. The job is to turn complicated business requirements into technical solutions and then into production software. Much of it is for government and higher education, where platforms are public-facing and high-stakes, so accessibility and security are part of the brief, not an afterthought.",
       "I shipped a hybrid RAG conversational search product in React and TypeScript, with multi-turn conversations, WebSocket streaming and source citations. It's now used in six customer implementations and increased search engagement by 18%.",
       "I've also helped shape the digital experience at Stanford University, Squiz's largest global client. I led the architecture of an AI-enabled solution for its legacy component system, which cut the time editors need to deploy new components by 25%.",
     ],
