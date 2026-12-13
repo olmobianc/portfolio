@@ -68,6 +68,7 @@ A few that have stayed with me:
 - *1984*, George Orwell
 - *Crime and Punishment*, Fyodor Dostoevsky
 - *Heart of Darkness*, Joseph Conrad
+- *Candide*, Voltaire
 
 ### Films
 
