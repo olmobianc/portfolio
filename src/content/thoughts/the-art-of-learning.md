@@ -8,7 +8,7 @@ topic: "Learning"
 
 I find it curious that we spend a significant portion of our formative years in educational institutions, yet some of the most meaningful things we learn in life happen outside of them.
 
-I studied engineering at Politecnico di Milano, a degree that exposed me to mathematics, physics, computer science and several other intellectually demanding disciplines. Yet much of what I know about software engineering today comes from independently exploring technologies, building things, making mistakes and attempting to solve problems that genuinely interested me.
+I studied engineering at [Politecnico di Milano](https://www.polimi.it/en), a degree that exposed me to mathematics, physics, computer science and several other intellectually demanding disciplines. Yet much of what I know about software engineering today comes from independently exploring technologies, building things, making mistakes and attempting to solve problems that genuinely interested me.
 
 This is not an argument against formal education. I value the intellectual foundations my education provided me with. But I have become increasingly interested in the conditions under which human beings develop a genuine understanding of something, rather than simply acquiring the ability to recall information about it.
 
@@ -24,7 +24,7 @@ It would be remarkably difficult to acquire either of these abilities through th
 
 There is a dimension of understanding that seems to emerge only through prolonged interaction with the subject itself. The knowledge becomes internalised to such an extent that it begins to influence perception.
 
-Richard Feynman was particularly interested in this kind of physical intuition. His ability to mentally explore physical phenomena, rather than approach them exclusively through mathematical formalism, was a distinctive aspect of his scientific thinking.
+[Richard Feynman](https://www.feynmanlectures.caltech.edu/) was particularly interested in this kind of physical intuition. His ability to mentally explore physical phenomena, rather than approach them exclusively through mathematical formalism, was a distinctive aspect of his scientific thinking.
 
 I find this fascinating because it suggests that understanding something deeply involves developing an internal representation of it that we can manipulate, experiment with and examine from different perspectives.
 
@@ -34,7 +34,7 @@ Knowing an equation and having an intuition for the phenomenon it describes are 
 
 One of my frustrations with conventional education is how frequently it presents the conclusions of human knowledge without exposing students to the intellectual journey that produced them.
 
-Consider atomic theory.
+Consider [atomic theory](https://en.wikipedia.org/wiki/Atomic_theory).
 
 At school, we are introduced to protons, neutrons and electrons, expected to memorise their properties and eventually demonstrate our knowledge through an examination.
 
@@ -56,11 +56,11 @@ Passing an examination and developing a lasting intellectual relationship with a
 
 Video games are an educational medium that I think we have substantially underestimated.
 
-Consider Kerbal Space Program. Players experiment with spacecraft design, propulsion, gravitational forces and orbital trajectories. They experience the consequences of insufficient thrust, inefficient trajectories and poorly timed manoeuvres.
+Consider [Kerbal Space Program](https://www.kerbalspaceprogram.com/). Players experiment with spacecraft design, propulsion, gravitational forces and orbital trajectories. They experience the consequences of insufficient thrust, inefficient trajectories and poorly timed manoeuvres.
 
-Orbital mechanics becomes something they have a practical reason to understand.
+[Orbital mechanics](https://en.wikipedia.org/wiki/Orbital_mechanics) becomes something they have a practical reason to understand.
 
-Or consider Factorio, a game in which players construct increasingly sophisticated production systems. Without being formally introduced to concepts such as resource allocation, bottlenecks, automation and throughput optimisation, players encounter these problems organically.
+Or consider [Factorio](https://www.factorio.com/), a game in which players construct increasingly sophisticated production systems. Without being formally introduced to concepts such as resource allocation, bottlenecks, automation and throughput optimisation, players encounter these problems organically.
 
 They develop an understanding of them because doing so allows them to accomplish something they want to accomplish.
 
@@ -82,6 +82,48 @@ The challenge is to create experiences that are genuinely enjoyable while preser
 
 I suspect there is enormous unexplored potential here.
 
+## The problem with gamification
+
+There is, however, a distinction I consider particularly important: learning through games and [gamifying education](https://en.wikipedia.org/wiki/Gamification_of_learning) are not the same thing.
+
+I am somewhat sceptical of video games designed primarily around the objective of being educational. The most intellectually stimulating games tend to offer interesting systems, meaningful decisions and sufficient complexity to reward experimentation. Learning emerges naturally from engaging with them.
+
+I suspect that prioritising the enjoyment and intellectual depth of an experience will often produce better educational outcomes than explicitly designing around a predetermined learning objective.
+
+Attaching points, badges and rewards to an otherwise uninspiring educational experience does very little to address what made it uninspiring in the first place.
+
+[Duolingo](https://www.duolingo.com/) is an interesting case.
+
+From a product perspective, I have considerable admiration for what the company has accomplished. Taking something as demanding as learning a foreign language, reducing the barriers to participation and distributing it on a global scale is an extraordinary achievement. It has made language education accessible to people who might otherwise never have considered pursuing it.
+
+Its ability to establish daily habits through thoughtful product design is equally impressive.
+
+Yet I am uncomfortable with some of the psychological mechanisms upon which that success relies.
+
+Streaks, experience points, leaderboards, notifications and competitive rankings are powerful instruments for influencing human behaviour. They encourage consistency, which is undoubtedly valuable when learning a language. But I wonder at what point the desire to maintain a streak begins to supersede the desire to learn the language itself.
+
+Someone maintaining a five-hundred-day streak may have developed a genuine appreciation for a foreign language. They may also have developed an attachment to an arbitrary numerical achievement. The distinction is not always obvious, particularly when both behaviours look identical from the perspective of product engagement metrics.
+
+Having worked in product management, I find this tension particularly interesting. Retention, daily active users and engagement are useful measures of a product's performance. They are considerably less reliable measures of intellectual development.
+
+An educational product that genuinely serves its users should be comfortable with the possibility that they eventually outgrow it. Someone who learns Italian and subsequently spends their evenings reading Italian literature, rather than opening an application, should represent a successful outcome.
+
+Whether that outcome is equally desirable from a commercial perspective is another question.
+
+This concern extends well beyond education. We have become remarkably sophisticated at designing digital environments that capture and retain human attention. I am less convinced that we have become equally sophisticated at determining whether that attention is being spent meaningfully.
+
+I sometimes think about the world depicted in [WALL-E](https://www.pixar.com/wall-e). Beneath its humour lies a rather unsettling vision of humanity: physically passive, perpetually entertained and increasingly dependent on technology to mediate even the most ordinary aspects of existence.
+
+What makes that vision uncomfortable is that its inhabitants appear perfectly content.
+
+I would like technological progress to enable a more intellectually and physically capable humanity. I find the alternative, in which increasingly sophisticated systems cater to our immediate psychological impulses while gradually diminishing our autonomy, considerably less appealing.
+
+The educational environments I envision are therefore quite different from applications designed to maximise engagement through behavioural incentives. I am interested in environments that allow people to become absorbed in the complexity of a subject because they genuinely want to understand it.
+
+There is something worth preserving in the experience of becoming fascinated by a problem without being rewarded for doing so.
+
+Not every worthwhile human activity needs an accompanying progress bar.
+
 ## Education in the age of artificial intelligence
 
 One of the more exciting implications of artificial intelligence, in my view, is what it could mean for educational software.
@@ -90,7 +132,7 @@ Historically, building sophisticated interactive environments has required consi
 
 That constraint is beginning to weaken.
 
-Imagine being curious about general relativity and being able to generate an interactive environment in which you can manipulate the mass of celestial objects, observe the effects on spacetime and explore the behaviour of light under different gravitational conditions.
+Imagine being curious about [general relativity](https://en.wikipedia.org/wiki/General_relativity) and being able to generate an interactive environment in which you can manipulate the mass of celestial objects, observe the effects on spacetime and explore the behaviour of light under different gravitational conditions.
 
 Or learning evolutionary biology by experimenting with a simulated ecosystem, introducing environmental pressures and observing how populations adapt across generations.
 
@@ -125,3 +167,7 @@ But there is a profound difference between struggling with a problem because you
 I would love to see educational environments that give people more freedom to experience the former.
 
 We have never had access to so many extraordinary instruments of learning. What we choose to do with them will be interesting to observe.
+
+---
+
+*Inspired by Nabeel Qureshi's 2020 essay, [Video Games are the Future of Education](https://nabeelqu.substack.com/p/education).*
