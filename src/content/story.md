@@ -64,11 +64,11 @@ A few that have stayed with me:
 
 ### Books
 
-- *Fahrenheit 451*, Ray Bradbury
-- *1984*, George Orwell
-- *Crime and Punishment*, Fyodor Dostoevsky
-- *Heart of Darkness*, Joseph Conrad
-- *Candide*, Voltaire
+- *Fahrenheit 451*, Ray Bradbury (1953)
+- *1984*, George Orwell (1949)
+- *Crime and Punishment*, Fyodor Dostoevsky (1866)
+- *Heart of Darkness*, Joseph Conrad (1899)
+- *Candide*, Voltaire (1759)
 
 ### Films
 
@@ -83,8 +83,8 @@ A few that have stayed with me:
 
 ### Video games
 
-- *The Witness*
-- *The Stanley Parable*
-- *Oblivion*
+- *The Witness*, Jonathan Blow (2016)
+- *The Stanley Parable*, Davey Wreden and William Pugh (2013)
+- *Oblivion*, Bethesda Game Studios (2006)
 
 <!-- TODO(olmo): One line on why each stayed with you would make this list much more interesting. Add more over time. -->
