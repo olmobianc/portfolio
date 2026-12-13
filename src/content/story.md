@@ -89,6 +89,7 @@ A few that have stayed with me:
 - *The Hateful Eight*, Quentin Tarantino (2015)
 - *Her*, Spike Jonze (2013)
 - *Zodiac*, David Fincher (2007)
+- *Totò, Peppino e la… malafemmina* (*Toto, Peppino, and the Hussy*), Camillo Mastrocinque (1956)
 
 ### Video games
 
