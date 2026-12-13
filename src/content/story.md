@@ -82,6 +82,8 @@ A few that have stayed with me:
 - *The Wailing*, Na Hong-jin (2016)
 - *You Can See Everything*, Nathan Fielder and Lance Oppenheim (2026)
 - *Così è la vita* (*That's Life*), Aldo, Giovanni & Giacomo and Massimo Venier (1998)
+- *Grave of the Fireflies*, Isao Takahata (1988)
+- *Take Out*, Sean Baker and Shih-Ching Tsou (2004)
 
 ### Video games
 
