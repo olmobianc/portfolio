@@ -64,6 +64,6 @@ A few that have stayed with me:
 
 - **Books:** *Fahrenheit 451* by Ray Bradbury, *1984* by George Orwell
 - **Films:** *Interstellar*, *Gattaca*, *Oldboy*, *Memento*, *Solaris*, *Triangle of Sadness*
-- **Video games:** *The Witness*, *The Stanley Parable*
+- **Video games:** *The Witness*, *The Stanley Parable*, *Oblivion*
 
 <!-- TODO(olmo): One line on why each stayed with you would make this list much more interesting. Add more over time. -->
