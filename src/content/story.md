@@ -76,6 +76,8 @@ A few that have stayed with me:
 - *Memento*, Christopher Nolan (2000)
 - *Solaris*, Andrei Tarkovsky (1972)
 - *Triangle of Sadness*, Ruben Östlund (2022)
+- *Memories of Murder*, Bong Joon-ho (2003)
+- *The Wailing*, Na Hong-jin (2016)
 
 ### Video games
 
