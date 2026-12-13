@@ -48,8 +48,8 @@ export default function Home() {
             ideas and enjoy understanding how things work.
           </p>
           <p>
-            I currently work at <Link href="/career">Squiz</Link>, building technology for enterprise and government
-            organisations, while independently building <Link href="/career#hobbymate">HobbyMate</Link>.
+            I currently work at <a href="https://www.squiz.net">Squiz</a>, building technology for enterprise and government
+            organisations, while independently building <a href="https://www.heyhobbymate.com">HobbyMate</a>.
           </p>
           <p>
             This website is a place to share my story, document my thoughts and keep track of the things I&apos;ve
