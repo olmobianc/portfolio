@@ -34,13 +34,3 @@ We spend enormous amounts of time discussing financial wealth, professional succ
 It is also something we tend to take for granted until it begins to disappear.
 
 I am ambitious about many things in life, but one of my greatest ambitions is to remain physically capable for as long as possible. I want to be playing tennis, getting into the ocean and discovering new sports decades from now.
-
-## The pleasure of being an amateur
-
-Not everything we do needs to be monetised, optimised or turned into an achievement.
-
-There is something beautiful about dedicating hundreds of hours to an activity simply because you love doing it. No financial incentive, no professional recognition, no obligation.
-
-Just the pleasure of participation.
-
-I hope I never lose that.
