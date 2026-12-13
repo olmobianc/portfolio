@@ -84,6 +84,9 @@ A few that have stayed with me:
 - *Così è la vita* (*That's Life*), Aldo, Giovanni & Giacomo and Massimo Venier (1998)
 - *Grave of the Fireflies*, Isao Takahata (1988)
 - *Take Out*, Sean Baker and Shih-Ching Tsou (2004)
+- *Chungking Express*, Wong Kar-wai (1994)
+- *The Darjeeling Limited*, Wes Anderson (2007)
+- *The Hateful Eight*, Quentin Tarantino (2015)
 
 ### Video games
 
