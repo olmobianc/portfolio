@@ -2,7 +2,7 @@ import Link from "next/link";
 import { formatDate, type PostMeta } from "@/lib/posts";
 import styles from "./ArticleList.module.css";
 
-export function ArticleList({ posts, showDescription = true }: { posts: PostMeta[]; showDescription?: boolean }) {
+export function ArticleList({ posts }: { posts: PostMeta[] }) {
   return (
     <ol className={styles.list}>
       {posts.map((post) => (
@@ -15,7 +15,6 @@ export function ArticleList({ posts, showDescription = true }: { posts: PostMeta
               {post.title}
             </Link>
             {post.draft && <span className={`meta ${styles.draft}`}> Draft</span>}
-            {showDescription && post.description && <p className={styles.description}>{post.description}</p>}
           </div>
         </li>
       ))}

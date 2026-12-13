@@ -33,12 +33,6 @@
   text-decoration-color: currentColor;
 }
 
-.description {
-  margin-top: var(--space-1);
-  color: var(--muted);
-  font-size: 0.95em;
-}
-
 .draft {
   color: var(--accent);
 }

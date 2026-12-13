@@ -79,7 +79,7 @@ export default function Home() {
           <h2 id="recent-title" className="section-title">
             Recent thoughts
           </h2>
-          <ArticleList posts={recent} showDescription={false} />
+          <ArticleList posts={recent} />
         </section>
       )}
     </>

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { formatDate, getPost, getPosts } from "@/lib/posts";
+import { getPost, getPosts } from "@/lib/posts";
 import { jsonLdString } from "@/lib/metadata";
 import { site } from "@/data/site";
 import styles from "./article.module.css";
@@ -49,8 +49,6 @@ export default async function ArticlePage({ params }: Props) {
     author: { "@type": "Person", name: site.name, url: site.url },
   };
 
-  const meta = [formatDate(post.date), post.topic, `${post.readingMinutes} min read`].filter(Boolean);
-
   return (
     <article>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }} />
@@ -59,12 +57,6 @@ export default async function ArticlePage({ params }: Props) {
       </p>
       <header className={styles.header}>
         <h1>{post.title}</h1>
-        {post.description && <p className={styles.description}>{post.description}</p>}
-        <p className="meta">
-          <time dateTime={post.date}>{meta[0]}</time>
-          {meta.slice(1).map((m) => ` · ${m}`)}
-          {post.draft && <span className={styles.draft}> · Draft</span>}
-        </p>
       </header>
       <div className="prose" dangerouslySetInnerHTML={{ __html: post.html }} />
       <footer className={`meta ${styles.footer}`}>

@@ -6,21 +6,6 @@
   margin-bottom: var(--space-5);
 }
 
-.header h1 {
-  margin-bottom: var(--space-3);
-}
-
-.description {
-  color: var(--muted);
-  font-size: var(--text-lg);
-  line-height: 1.45;
-  margin-bottom: var(--space-3);
-}
-
-.draft {
-  color: var(--accent);
-}
-
 .footer {
   display: flex;
   flex-wrap: wrap;
