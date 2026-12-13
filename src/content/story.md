@@ -99,6 +99,7 @@ A few that have stayed with me:
 - *Totò, Peppino e la… malafemmina* (*Toto, Peppino, and the Hussy*), Camillo Mastrocinque (1956)
 - *WALL·E*, Andrew Stanton (2008)
 - *Battle Royale*, Kinji Fukasaku (2000)
+- *No Other Choice*, Park Chan-wook (2025)
 
 ### Video games
 
