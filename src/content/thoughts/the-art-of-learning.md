@@ -10,7 +10,7 @@ I find it curious that we spend a significant portion of our formative years in 
 
 I studied engineering at [Politecnico di Milano](https://www.polimi.it/en), a degree that exposed me to mathematics, physics, computer science and several other intellectually demanding disciplines. Yet much of what I know about software engineering today comes from independently exploring technologies, building things, making mistakes and attempting to solve problems that genuinely interested me.
 
-The same is true of English. I studied it at school, but I actually learned it playing *GTA: San Andreas* and *Call of Duty*, and watching films downloaded onto my brother's PC.
+The same is true of English. I studied it at school, but I actually learned it playing [*GTA: San Andreas*](https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas) and [*Call of Duty*](https://en.wikipedia.org/wiki/Call_of_Duty), and watching films downloaded onto my brother's PC.
 
 This is not an argument against formal education. I value the intellectual foundations my education provided me with. But I have become increasingly interested in the conditions under which human beings develop a genuine understanding of something, rather than simply acquiring the ability to recall information about it.
 
