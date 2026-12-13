@@ -23,8 +23,6 @@ It is remarkably easy to consider yourself a disciplined, rational and resilient
 
 Competition provides a rather inconvenient reality check.
 
-I enjoy discovering where my limits are, although I suspect I enjoy challenging those limits even more.
-
 ## A different kind of wealth
 
 As I get older, I increasingly appreciate the privilege of having a body that allows me to run, jump, swim, surf and compete.
