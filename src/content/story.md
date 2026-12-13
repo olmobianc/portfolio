@@ -71,6 +71,7 @@ A few that have stayed with me:
 - *Candide*, Voltaire (1759)
 - *The Picture of Dorian Gray*, Oscar Wilde (1890)
 - *Animal Farm*, George Orwell (1945)
+- *Perfume: The Story of a Murderer*, Patrick Süskind (1985)
 
 ### Films
 
