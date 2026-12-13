@@ -21,7 +21,9 @@ export function Footer() {
               <a href="/rss.xml">RSS</a>
             </li>
           </ul>
-          <p>{site.location}</p>
+          <p>
+            © {new Date().getFullYear()} {site.name}
+          </p>
         </div>
       </Container>
     </footer>
