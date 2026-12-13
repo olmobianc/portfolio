@@ -8,7 +8,7 @@
   motivation or detail, there is a TODO instead.
 -->
 
-## Italy
+## Venice, Italy
 
 I was born and raised in Venice, surrounded by centuries of innovation: architecture, culture and engineering built to defy nature. That early exposure sparked a lasting fascination with how complex systems are designed, built and maintained.
 
@@ -18,7 +18,7 @@ I took my first computer science course at sixteen, and that was the start of it
 
 <!-- TODO(olmo): What hooked you in that first course? The first thing you built? -->
 
-## Milan
+## Milan, Italy
 
 I studied Engineering of Computing Systems at Politecnico di Milano, from 2015 to 2019. It taught me to model messy problems before trying to solve them, and gave me a foundation that reaches well beyond software: automation, telecommunications, electronics.
 
@@ -28,7 +28,7 @@ After graduating I started as a front-end developer at Deloitte, building e-comm
 
 <!-- TODO(olmo): Confirm the last sentence reflects what you actually learned. Replace it if not. -->
 
-## Sydney
+## Sydney, Australia
 
 In 2022 I moved from Italy to Australia, and started as a software engineer at Squiz in Sydney.
 
