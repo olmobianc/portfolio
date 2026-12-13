@@ -81,6 +81,7 @@ A few that have stayed with me:
 - *Memories of Murder*, Bong Joon-ho (2003)
 - *The Wailing*, Na Hong-jin (2016)
 - *You Can See Everything*, Nathan Fielder and Lance Oppenheim (2026)
+- *Così è la vita* (*That's Life*), Aldo, Giovanni & Giacomo and Massimo Venier (1998)
 
 ### Video games
 
