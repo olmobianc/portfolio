@@ -100,6 +100,7 @@ A few that have stayed with me:
 - *WALL·E*, Andrew Stanton (2008)
 - *Battle Royale*, Kinji Fukasaku (2000)
 - *No Other Choice*, Park Chan-wook (2025)
+- *Goodfellas*, Martin Scorsese (1990)
 
 ### Video games
 
