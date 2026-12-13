@@ -104,6 +104,7 @@ A few that have stayed with me:
 - *Whiplash*, Damien Chazelle (2014)
 - *Parasite*, Bong Joon-ho (2019)
 - *Everything Everywhere All at Once*, Daniel Kwan and Daniel Scheinert (2022)
+- *Into the Wild*, Sean Penn (2007)
 
 ### Video games
 
