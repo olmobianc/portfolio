@@ -58,13 +58,12 @@ Today I play tennis and surf, and I still like challenging myself physically. I'
 
 <!-- TODO(olmo): Is there a link to the films (YouTube)? Add it here if you want it public. What does tennis or surfing give you that work doesn't? -->
 
-## Books and films
+## Books, films and video games
 
 A few that have stayed with me:
 
-- *Fahrenheit 451*, Ray Bradbury
-- *1984*, George Orwell
-- *Interstellar*
-- *Gattaca*
+- **Books:** *Fahrenheit 451* by Ray Bradbury, *1984* by George Orwell
+- **Films:** *Interstellar*, *Gattaca*
+- **Video games:** *The Witness*, *The Stanley Parable*
 
 <!-- TODO(olmo): One line on why each stayed with you would make this list much more interesting. Add more over time. -->
