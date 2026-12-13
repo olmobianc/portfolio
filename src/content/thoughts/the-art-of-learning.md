@@ -2,6 +2,7 @@
 title: "The art of learning"
 date: 2026-12-13
 description: "Some of the most meaningful things we learn in life happen outside educational institutions."
+order: 1
 topic: "Learning"
 ---
 

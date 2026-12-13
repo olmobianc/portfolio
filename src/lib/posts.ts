@@ -12,6 +12,8 @@ export type PostMeta = {
   date: string;
   description?: string;
   topic?: string;
+  /** Optional position in the list: 1 comes first. Posts without one follow, newest first. */
+  order?: number;
   draft: boolean;
   readingMinutes: number;
 };
@@ -50,6 +52,7 @@ function readFile(fileName: string): { meta: PostMeta; body: string } {
       date: toIsoDate(data.date, fileName),
       description: optionalString(data.description),
       topic: optionalString(data.topic),
+      order: typeof data.order === "number" ? data.order : undefined,
       draft: data.draft === true,
       readingMinutes: readingMinutes(content),
     },
@@ -67,8 +70,15 @@ export function getPosts(): PostMeta[] {
   return postFiles()
     .map((f) => readFile(f).meta)
     .filter((p) => showDrafts || !p.draft)
-    // Newest first; posts on the same day are ordered by title.
-    .sort((a, b) => b.date.localeCompare(a.date) || a.title.localeCompare(b.title));
+    .sort(comparePosts);
+}
+
+/** Posts with an "order" come first (1, 2, …); the rest are newest first, then by title. */
+function comparePosts(a: PostMeta, b: PostMeta): number {
+  const ao = a.order ?? Infinity;
+  const bo = b.order ?? Infinity;
+  if (ao !== bo) return ao - bo;
+  return b.date.localeCompare(a.date) || a.title.localeCompare(b.title);
 }
 
 export async function getPost(slug: string): Promise<Post | null> {

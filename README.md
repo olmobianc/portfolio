@@ -44,6 +44,7 @@ Content and personal details are kept apart from presentation. To change a link,
    date: 2027-01-15            # YYYY-MM-DD
    description: "Optional one-line summary for the index, RSS and link previews."
    topic: "Life"               # optional
+   order: 1                    # optional: pin to a position in the list (1 = first)
    draft: true                 # remove this line to publish
    ---
    ```
