@@ -106,5 +106,6 @@ A few that have stayed with me:
 - *Oblivion*, Bethesda Game Studios (2006)
 - *Kingdom Hearts II*, Square Enix (2005)
 - *Limbo*, Playdead (2010)
+- *It Takes Two*, Hazelight Studios (2021)
 
 <!-- TODO(olmo): One line on why each stayed with you would make this list much more interesting. Add more over time. -->
