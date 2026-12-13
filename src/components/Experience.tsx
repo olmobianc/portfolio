@@ -5,7 +5,7 @@ export function Experience({ role, headingLevel = 3 }: { role: Role; headingLeve
   const Heading = `h${headingLevel}` as const;
   return (
     <article className={styles.role}>
-      <header className={styles.header}>
+      <header className={`entry-header ${styles.header}`}>
         <Heading className={styles.company}>
           {role.url ? <a href={role.url}>{role.company}</a> : role.company}
         </Heading>

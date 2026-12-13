@@ -44,12 +44,14 @@ export default function CareerPage() {
         <h2 id="education-title" className="section-title">
           Education
         </h2>
-        <h3 className={styles.school}>
-          <a href={education.url}>{education.school}</a>
-        </h3>
-        <p className="meta">
-          {education.degree} · {education.location} · {education.start} – {education.end}
-        </p>
+        <div className="entry-header">
+          <h3 className={styles.school}>
+            <a href={education.url}>{education.school}</a>
+          </h3>
+          <p className="meta">
+            {education.degree} · {education.location} · {education.start} – {education.end}
+          </p>
+        </div>
       </section>
 
       <section className="section" aria-labelledby="toolkit-title">

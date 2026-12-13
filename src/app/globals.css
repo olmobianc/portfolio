@@ -236,6 +236,15 @@ main {
   margin-bottom: var(--space-4);
 }
 
+/* A name and its details on one line, wrapping on narrow screens. */
+.entry-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: var(--space-3);
+  row-gap: var(--space-1);
+}
+
 .stack > * + * {
   margin-top: var(--space-3);
 }
