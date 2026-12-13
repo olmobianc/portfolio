@@ -67,6 +67,7 @@ A few that have stayed with me:
 - *Fahrenheit 451*, Ray Bradbury
 - *1984*, George Orwell
 - *Crime and Punishment*, Fyodor Dostoevsky
+- *Heart of Darkness*, Joseph Conrad
 
 ### Films
 
