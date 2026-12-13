@@ -20,7 +20,7 @@ There was nothing particularly romantic about those mornings. Yet, looking back,
 
 ## The freedom of surfing
 
-Surfing introduced me to an entirely different relationship with sport. It also became part of one of the most significant chapters of my life: [moving to Australia](/story), leaving behind the country and continent I had grown up in.
+Surfing introduced me to an entirely different relationship with sport. It also became part of one of the most significant chapters of my life: moving to Australia, leaving behind the country and continent I had grown up in.
 
 There are few sensations I would compare to the freedom and almost euphoric pleasure of riding a wave. The ocean is unpredictable, indifferent to your ambitions and entirely beyond your control. You have to learn to understand it, respect it and work with what it gives you.
 
@@ -30,7 +30,7 @@ When I am sitting on my board in the ocean, waiting for a wave, very little else
 
 ## The intellectual side of movement
 
-[Bouldering](https://en.wikipedia.org/wiki/Bouldering) fascinated me for a different reason. I was struck by how deeply connected it is to problem-solving.
+Bouldering fascinated me for a different reason. I was struck by how deeply connected it is to problem-solving.
 
 Standing in front of a climbing wall, you are essentially presented with a physical puzzle. Strength alone is often insufficient. You have to understand positioning, balance, leverage and the sequence of movements required to reach the top.
 
