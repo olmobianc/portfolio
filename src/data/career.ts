@@ -63,6 +63,7 @@ export const roles: Role[] = [
     start: "Dec 2020",
     end: "Feb 2022",
     location: "Milan",
+    url: "https://www.loreal.com",
     summary: [
       "I owned digital product and technology initiatives across L'Oréal Luxe Italy's direct-to-consumer e-commerce portfolio, including Kiehl's, Lancôme and Yves Saint Laurent, reporting directly to the Luxe Director.",
       "I launched Quick Add to Cart, which increased conversion rates by 5% and was later adopted in five other European markets. I also ran digital operations for sites with roughly 10 million visits a year.",
@@ -74,6 +75,7 @@ export const roles: Role[] = [
     start: "Dec 2019",
     end: "Jun 2020",
     location: "Milan",
+    url: "https://www.deloitte.com",
     summary: [
       "Built front-end features for multi-brand B2C e-commerce replatforming projects for Italian fashion and luxury clients, on Salesforce B2C Commerce Cloud.",
     ],
@@ -86,6 +88,7 @@ export const education = {
   start: "2015",
   end: "2019",
   location: "Milan",
+  url: "https://www.polimi.it/en",
 };
 
 /** Grouped, not graded. Rendered as plain prose lines, not a dashboard. */

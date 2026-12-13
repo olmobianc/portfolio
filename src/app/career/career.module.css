@@ -3,6 +3,15 @@
   margin-bottom: var(--space-1);
 }
 
+.school a {
+  color: inherit;
+  text-decoration-color: var(--rule);
+}
+
+.school a:hover {
+  color: var(--accent);
+}
+
 .toolkit {
   margin: 0;
 }
