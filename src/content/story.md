@@ -72,6 +72,7 @@ A few that have stayed with me:
 - *The Picture of Dorian Gray*, Oscar Wilde (1890)
 - *Animal Farm*, George Orwell (1945)
 - *Perfume: The Story of a Murderer*, Patrick Süskind (1985)
+- *Project Hail Mary*, Andy Weir (2021)
 
 ### Films
 
