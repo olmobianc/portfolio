@@ -2,6 +2,7 @@ import Link from "next/link";
 import { site } from "@/data/site";
 import { Container } from "./Container";
 import { NavLinks } from "./NavLinks";
+import { ThemeToggle } from "./ThemeToggle";
 import styles from "./Header.module.css";
 
 export function Header() {
@@ -12,9 +13,12 @@ export function Header() {
           <Link href="/" className={styles.name}>
             {site.name}
           </Link>
-          <nav aria-label="Main">
-            <NavLinks />
-          </nav>
+          <div className={styles.end}>
+            <nav aria-label="Main">
+              <NavLinks />
+            </nav>
+            <ThemeToggle />
+          </div>
         </div>
       </Container>
     </header>

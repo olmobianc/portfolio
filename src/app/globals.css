@@ -4,7 +4,7 @@
    ========================================================================== */
 
 :root {
-  color-scheme: light dark;
+  color-scheme: light;
 
   --bg: #f8f6f1;
   --text: #1d1c1a;
@@ -41,8 +41,23 @@
   }
 }
 
+/* Dark theme: chosen with the toggle (data-theme on <html>), or from the
+   system setting when no choice has been made or JavaScript is off. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #161615;
+  --text: #e8e5de;
+  --muted: #a39f96;
+  --rule: #2f2e2b;
+  --accent: #a9aeea;
+  --accent-soft: rgb(169 174 234 / 0.4);
+  --code-bg: #20201e;
+  --selection: rgb(169 174 234 / 0.22);
+}
+
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme]) {
+    color-scheme: dark;
     --bg: #161615;
     --text: #e8e5de;
     --muted: #a39f96;
@@ -363,8 +378,12 @@ code {
   color: var(--shiki-light);
 }
 
+:root[data-theme="dark"] .prose pre [data-line] span {
+  color: var(--shiki-dark);
+}
+
 @media (prefers-color-scheme: dark) {
-  .prose pre [data-line] span {
+  :root:not([data-theme]) .prose pre [data-line] span {
     color: var(--shiki-dark);
   }
 }

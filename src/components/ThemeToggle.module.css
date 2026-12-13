@@ -1,0 +1,50 @@
+.toggle {
+  display: inline-grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 1px solid var(--rule);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.toggle:hover {
+  color: var(--text);
+  border-color: var(--muted);
+}
+
+.toggle svg {
+  width: 1.125rem;
+  height: 1.125rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Show the sun in light mode, the moon in dark mode. */
+.moon {
+  display: none;
+}
+
+:global(:root[data-theme="dark"]) .sun {
+  display: none;
+}
+
+:global(:root[data-theme="dark"]) .moon {
+  display: block;
+}
+
+@media (prefers-color-scheme: dark) {
+  :global(:root:not([data-theme])) .sun {
+    display: none;
+  }
+
+  :global(:root:not([data-theme])) .moon {
+    display: block;
+  }
+}
