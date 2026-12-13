@@ -73,6 +73,9 @@ A few that have stayed with me:
 - *Animal Farm*, George Orwell (1945)
 - *Perfume: The Story of a Murderer*, Patrick Süskind (1985)
 - *Project Hail Mary*, Andy Weir (2021)
+- *Sapiens*, Yuval Noah Harari (2011)
+- *Pale Blue Dot*, Carl Sagan (1994)
+- *Zero to One*, Peter Thiel with Blake Masters (2014)
 
 ### Films
 
