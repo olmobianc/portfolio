@@ -54,9 +54,9 @@ Curious by nature, I set out to see the world. Years of solo travel and competit
 
 <!-- TODO(olmo): Where did you travel, and which sport did you compete in? Naming them makes this real. -->
 
-Today I play tennis and surf, and I still like challenging myself physically. I've always been drawn to sports that put me in touch with nature: surfing, kayaking, rock climbing. I also enjoy making short films of those adventures.
+Today I play tennis and surf, and I still like challenging myself physically. I've always been drawn to sports that put me in touch with nature: surfing, kayaking, rock climbing. I'm also a big astronomy nerd, fascinated by everything to do with space and the universe.
 
-<!-- TODO(olmo): Is there a link to the films (YouTube)? Add it here if you want it public. What does tennis or surfing give you that work doesn't? -->
+<!-- TODO(olmo): Optional: link to An ode to sports (/thoughts/an-ode-to-sports), which tells this story in full. -->
 
 ## Books, films and video games
 
