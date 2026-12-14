@@ -1,5 +1,20 @@
 import type { Role } from "@/data/career";
+import type { ReactNode } from "react";
 import styles from "./Experience.module.css";
+
+/** Renders plain text, turning [label](https://…) into links. */
+function withLinks(text: string): ReactNode[] {
+  return text.split(/(\[[^\]]+\]\(https?:\/\/[^)\s]+\))/).map((part, i) => {
+    const m = /^\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)$/.exec(part);
+    return m ? (
+      <a key={i} href={m[2]}>
+        {m[1]}
+      </a>
+    ) : (
+      part
+    );
+  });
+}
 
 export function Experience({ role, headingLevel = 3 }: { role: Role; headingLevel?: 2 | 3 }) {
   const Heading = `h${headingLevel}` as const;
@@ -18,13 +33,13 @@ export function Experience({ role, headingLevel = 3 }: { role: Role; headingLeve
       </header>
       <div className="stack">
         {role.summary.map((paragraph) => (
-          <p key={paragraph}>{paragraph}</p>
+          <p key={paragraph}>{withLinks(paragraph)}</p>
         ))}
       </div>
       {role.details && (
         <ul className={styles.details}>
           {role.details.map((d) => (
-            <li key={d}>{d}</li>
+            <li key={d}>{withLinks(d)}</li>
           ))}
         </ul>
       )}

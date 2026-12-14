@@ -10,7 +10,7 @@ export type Role = {
   end: string;
   location: string;
   url?: string;
-  /** Short paragraphs of prose. */
+  /** Short paragraphs of prose. Inline links use [text](https://…). */
   summary: string[];
   /** Optional concrete details, kept short. */
   details?: string[];
@@ -47,13 +47,9 @@ export const roles: Role[] = [
     location: "Sydney",
     url: "https://www.squiz.net",
     summary: [
-      "At Squiz I embed directly with enterprise and government customers, more than ten so far, including Gilbert + Tobin, the Parliament of New South Wales and Macquarie University. The job is to turn complicated business requirements into technical solutions and then into production software. Much of it is for government and higher education, where platforms are public-facing and high-stakes, so accessibility and security are part of the brief, not an afterthought.",
+      "At Squiz I embed directly with enterprise and government customers, more than ten so far, including [Gilbert + Tobin](https://www.gtlaw.com.au), the [Parliament of New South Wales](https://www.parliament.nsw.gov.au) and [Macquarie University](https://www.mq.edu.au). The job is to turn complicated business requirements into technical solutions and then into production software. Much of it is for government and higher education, where platforms are public-facing and high-stakes, so accessibility and security are part of the brief, not an afterthought.",
       "I shipped a hybrid RAG conversational search product in React and TypeScript, with multi-turn conversations, WebSocket streaming and source citations. It's now used in six customer implementations and increased search engagement by 18%.",
-      "I've also helped shape the digital experience at Stanford University, Squiz's largest global client. I led the architecture of an AI-enabled solution for its legacy component system, which cut the time editors need to deploy new components by 25%.",
-    ],
-    details: [
-      "Drove adoption of AI-assisted engineering workflows across enterprise projects and presented the practices to 30 engineers.",
-      "Built AI-native developer workflows with Figma MCP and Atlassian Rovo, bringing design-to-code automation and requirement retrieval into everyday tooling.",
+      "I've also helped shape the digital experience at [Stanford University](https://www.stanford.edu), Squiz's largest global client. I led the architecture of an AI-enabled solution for its legacy component system, which cut the time editors need to deploy new components by 25%.",
     ],
     stack: ["TypeScript", "React", "Node.js", "Python", "FastAPI", "RAG", "MCP", "WebSockets"],
   },
