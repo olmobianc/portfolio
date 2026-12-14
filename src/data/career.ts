@@ -47,9 +47,10 @@ export const roles: Role[] = [
     location: "Sydney",
     url: "https://www.squiz.net",
     summary: [
-      "At Squiz I embed directly with enterprise and government customers, more than ten so far, including [Gilbert + Tobin](https://www.gtlaw.com.au), the [Parliament of New South Wales](https://www.parliament.nsw.gov.au) and [Macquarie University](https://www.mq.edu.au). The job is to turn complicated business requirements into technical solutions and then into production software. Much of it is for government and higher education, where platforms are public-facing and high-stakes, so accessibility and security are part of the brief, not an afterthought.",
-      "I shipped a hybrid RAG conversational search product in React and TypeScript, with multi-turn conversations, WebSocket streaming and source citations. It's now used in six customer implementations and increased search engagement by 18%.",
-      "I've also helped shape the digital experience at [Stanford University](https://www.stanford.edu), Squiz's largest global client. I led the architecture of an AI-enabled solution for its legacy component system, which cut the time editors need to deploy new components by 25%.",
+      "At Squiz, I operate as a Forward Deployed Engineer (FDE), working at the intersection of software engineering, solution architecture and customer engagement. I've worked directly with more than thirty enterprise and government organisations, including [Gilbert + Tobin](https://www.gtlaw.com.au/), the [Parliament of New South Wales](https://www.parliament.nsw.gov.au/) and [Macquarie University](https://www.mq.edu.au/).",
+      "My work spans the entire delivery lifecycle, from technical discovery and understanding complex business problems to architecting, implementing and deploying production-ready solutions. Much of this work is within government and higher education, where accessibility, security and reliability are fundamental engineering requirements.",
+      "I shipped a hybrid RAG-powered conversational search product built in React and TypeScript, supporting multi-turn conversations, WebSocket streaming and source citations. The solution has since been adopted by six other universities, increasing search engagement by 18%.",
+      "I've also contributed to the digital experience of [Stanford University](https://www.stanford.edu/), Squiz's largest global customer, working as part of the engineering team that designed and delivered an AI-enabled solution for its legacy component system, reducing the time required by editors to deploy new components by 25%.",
     ],
     stack: ["TypeScript", "React", "Node.js", "Python", "FastAPI", "RAG", "MCP", "WebSockets"],
   },
