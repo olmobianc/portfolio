@@ -50,13 +50,11 @@ I want to build things that matter to the people who use them. I'm interested in
 
 ## Outside work
 
-Curious by nature, I set out to see the world. Years of solo travel and competitive sports shaped my character: they made me more adaptable, clearer in my thinking and calmer under pressure.
+Travel has played a significant role in shaping who I am. Spending years exploring different parts of the world, often alone, exposed me to different cultures, languages and ways of interpreting life. It challenged many of my assumptions and made me more adaptable and open to unfamiliar perspectives.
 
-<!-- TODO(olmo): Where did you travel, and which sport did you compete in? Naming them makes this real. -->
+Sport has also been a constant throughout my life. From competitive football and kayaking growing up in Italy to surfing, bouldering and, more recently, tennis. I enjoy the physical challenge, the process of getting better at something and the opportunity to spend time in nature.
 
-Today I play tennis and surf, and I still like challenging myself physically. I've always been drawn to sports that put me in touch with nature: surfing, kayaking, rock climbing. I'm also a big astronomy nerd, fascinated by everything to do with space and the universe.
-
-<!-- TODO(olmo): Optional: link to An ode to sports (/thoughts/an-ode-to-sports), which tells this story in full. -->
+I have quite a few interests outside of sport and work, ranging from philosophy and astronomy to mathematics and AI. I also love cinema, books and video games, particularly for their ability to tell compelling stories, explore the human condition and offer perspectives that extend well beyond fiction.
 
 ## Books, films and video games
 
