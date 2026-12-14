@@ -62,7 +62,7 @@ export const roles: Role[] = [
     url: "https://www.loreal.com",
     summary: [
       "Owned digital product and technology initiatives across L'Oréal Luxe Italy's direct-to-consumer e-commerce portfolio, including [Kiehl's](https://www.kiehls.com), [Lancôme](https://www.lancome.com) and [Yves Saint Laurent](https://www.yslbeauty.com), reporting directly to the Luxe Director.",
-      "Launched Quick Add to Cart, which increased conversion rates by 5% and was later adopted in five European markets. Also ran digital operations for sites with roughly 10 million visits a year.",
+      "Launched a Quick Add to Cart feature from 0 to 1, which increased conversion rates by 5% and was later adopted in five European markets within L'Oréal's portfolio of countries. Also ran digital operations for sites with roughly 10 million visits a year, generating around €1 billion in annual revenue.",
     ],
   },
   {
