@@ -73,7 +73,7 @@ export const roles: Role[] = [
     location: "Milan",
     url: "https://www.deloitte.com",
     summary: [
-      "Built front-end features for multi-brand B2C e-commerce replatforming projects for Italian fashion and luxury clients, on Salesforce B2C Commerce Cloud.",
+      "Built front-end features for multi-brand B2C e-commerce replatforming projects for Italian fashion and luxury clients, on [Salesforce B2C Commerce Cloud](https://www.salesforce.com/commerce/).",
     ],
   },
 ];
