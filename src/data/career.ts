@@ -51,7 +51,7 @@ export const roles: Role[] = [
       "This international exposure has given me experience navigating complex technical and organisational challenges across government, higher education and enterprise environments.",
       "My work spans the entire delivery lifecycle, from technical discovery and understanding complex business problems to architecting, implementing and deploying production-ready solutions. Much of this work is within government and higher education, where accessibility, security and reliability are fundamental engineering requirements.",
       "I shipped a hybrid RAG-powered conversational search product built in React and TypeScript, supporting multi-turn conversations, WebSocket streaming and source citations. The solution has since been adopted by six other universities, increasing search engagement by 18%.",
-      "I've also contributed to the digital experience of [Stanford University](https://www.stanford.edu/), Squiz's largest global customer, working as part of the engineering team that designed and delivered an AI-enabled solution for its legacy component system, reducing the time required by editors to deploy new components by 25%.",
+      "At [Stanford University](https://www.stanford.edu/), Squiz's largest global customer, I played a key role in architecting and delivering an AI-enabled solution to modernise the university's legacy component system. The solution streamlined editorial workflows, reducing the time required to deploy new components by 25%.",
     ],
     stack: ["TypeScript", "React", "Node.js", "Python", "FastAPI", "RAG", "MCP", "WebSockets"],
   },
