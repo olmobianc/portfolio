@@ -23,7 +23,7 @@ When we consider the scale of the cosmos, much of what governs our daily lives b
 
 But recognising our cosmic insignificance does not mean dismissing the significance of human experience. The suffering of another person does not become less real because the universe is indifferent to it. If anything, that indifference makes our responsibility towards one another more important. Nobody else is coming to impose fairness upon the world.
 
-This is where I find myself caught between humanism and existentialism. I have an enormous admiration for human potential, yet a persistent dissatisfaction with how we choose to exercise it. I believe in progress, but I am sceptical of the assumption that technological advancement inevitably makes us a better civilisation. Oh actually maybe it does, but worst human beings.
+This is where I find myself caught between humanism and existentialism. I have an enormous admiration for human potential, yet a persistent dissatisfaction with how we choose to exercise it. I believe in progress, but I am sceptical of the assumption that technological advancement inevitably makes us a better civilisation. Oh actually maybe it does, but worst human beings?
 
 Gaetano's song reminds me that these contradictions do not need to be resolved for life to be appreciated.
 
