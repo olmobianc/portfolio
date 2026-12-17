@@ -10,10 +10,10 @@ export type PostMeta = {
   title: string;
   /** ISO date, YYYY-MM-DD */
   date: string;
+  /** Date plus optional time ("2026-12-13T16:44"), used to order posts published on the same day. */
+  published: string;
   description?: string;
   topic?: string;
-  /** Optional position in the list: 1 comes first. Posts without one follow, newest first. */
-  order?: number;
   draft: boolean;
   readingMinutes: number;
 };
@@ -23,10 +23,13 @@ export type Post = PostMeta & { html: string };
 /** Drafts are visible while running `npm run dev`, never in a production build. */
 const showDrafts = process.env.NODE_ENV === "development";
 
-function toIsoDate(value: unknown, file: string): string {
-  if (value instanceof Date) return value.toISOString().slice(0, 10);
-  if (typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value)) return value;
-  throw new Error(`${file}: "date" must be written as YYYY-MM-DD`);
+/** Accepts YYYY-MM-DD, or YYYY-MM-DDTHH:MM (no timezone) to order posts within a day. */
+function toIsoDateTime(value: unknown, file: string): string {
+  if (value instanceof Date) return value.toISOString().slice(0, 16);
+  if (typeof value === "string" && /^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2})?$/.test(value)) {
+    return value.length === 10 ? `${value}T00:00` : value;
+  }
+  throw new Error(`${file}: "date" must be written as YYYY-MM-DD or YYYY-MM-DDTHH:MM`);
 }
 
 function optionalString(value: unknown): string | undefined {
@@ -44,15 +47,16 @@ function readFile(fileName: string): { meta: PostMeta; body: string } {
   const { data, content } = matter(raw);
   const title = optionalString(data.title);
   if (!title) throw new Error(`${fileName}: missing "title" in frontmatter`);
+  const published = toIsoDateTime(data.date, fileName);
 
   return {
     meta: {
       slug,
       title,
-      date: toIsoDate(data.date, fileName),
+      date: published.slice(0, 10),
+      published,
       description: optionalString(data.description),
       topic: optionalString(data.topic),
-      order: typeof data.order === "number" ? data.order : undefined,
       draft: data.draft === true,
       readingMinutes: readingMinutes(content),
     },
@@ -73,12 +77,9 @@ export function getPosts(): PostMeta[] {
     .sort(comparePosts);
 }
 
-/** Posts with an "order" come first (1, 2, …); the rest are newest first, then by title. */
+/** Most recently published first, then by title. */
 function comparePosts(a: PostMeta, b: PostMeta): number {
-  const ao = a.order ?? Infinity;
-  const bo = b.order ?? Infinity;
-  if (ao !== bo) return ao - bo;
-  return b.date.localeCompare(a.date) || a.title.localeCompare(b.title);
+  return b.published.localeCompare(a.published) || a.title.localeCompare(b.title);
 }
 
 export async function getPost(slug: string): Promise<Post | null> {

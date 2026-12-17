@@ -1,6 +1,6 @@
 ---
 title: "Ma il cielo è sempre più blu"
-date: 2026-12-17
+date: 2026-12-17T18:42
 description: "Rino Gaetano, Camus and the absurd: on human contradictions and an indifferent universe."
 topic: "Philosophy"
 ---

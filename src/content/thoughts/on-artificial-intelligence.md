@@ -1,6 +1,6 @@
 ---
 title: "On artificial intelligence"
-date: 2026-12-13
+date: 2026-12-13T16:29
 description: "Of all the technological developments I have witnessed in my lifetime, artificial intelligence is the one I find most intellectually fascinating."
 topic: "Technology"
 ---

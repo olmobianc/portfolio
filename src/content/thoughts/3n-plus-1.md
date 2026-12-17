@@ -1,6 +1,6 @@
 ---
 title: "3n + 1"
-date: 2026-12-13
+date: 2026-12-13T16:33
 description: "A problem a child could understand, which mathematicians have been unable to solve for decades."
 topic: "Mathematics"
 ---

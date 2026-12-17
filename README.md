@@ -41,10 +41,9 @@ Content and personal details are kept apart from presentation. To change a link,
    ```yaml
    ---
    title: "What tennis teaches me about improvement"
-   date: 2027-01-15            # YYYY-MM-DD
+   date: 2027-01-15            # YYYY-MM-DD, or YYYY-MM-DDTHH:MM to order same-day posts
    description: "Optional one-line summary for the index, RSS and link previews."
    topic: "Life"               # optional
-   order: 1                    # optional: pin to a position in the list (1 = first)
    draft: true                 # remove this line to publish
    ---
    ```
