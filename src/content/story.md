@@ -74,6 +74,7 @@ A few that have stayed with me:
 - *Sapiens*, Yuval Noah Harari (2011)
 - *Pale Blue Dot*, Carl Sagan (1994)
 - *Zero to One*, Peter Thiel with Blake Masters (2014)
+- *Meditations*, Marcus Aurelius (c. 170–180)
 
 ### Films
 
