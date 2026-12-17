@@ -61,7 +61,6 @@ export default async function ArticlePage({ params }: Props) {
       <div className="prose" dangerouslySetInnerHTML={{ __html: post.html }} />
       <footer className={`meta ${styles.footer}`}>
         <Link href="/thoughts">← All thoughts</Link>
-        <a href={`mailto:${site.email}?subject=${encodeURIComponent(`Re: ${post.title}`)}`}>Reply by email</a>
       </footer>
     </article>
   );
