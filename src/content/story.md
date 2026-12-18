@@ -107,6 +107,7 @@ A few that have stayed with me:
 - *Soul*, Pete Docter and Kemp Powers (2020)
 - *The Social Network*, David Fincher (2010)
 - *Anora*, Sean Baker (2024)
+- *Army of Darkness*, Sam Raimi (1992)
 
 ### Video games
 
