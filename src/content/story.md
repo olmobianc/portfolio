@@ -119,5 +119,6 @@ A few that have stayed with me:
 - *Fallout 3*, Bethesda Game Studios (2008)
 - *Battlefield 2*, DICE (2005)
 - *God of War II*, Santa Monica Studio (2007)
+- *Grand Theft Auto: San Andreas*, Rockstar North (2004)
 
 <!-- TODO(olmo): One line on why each stayed with you would make this list much more interesting. Add more over time. -->
