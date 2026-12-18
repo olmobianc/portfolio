@@ -112,7 +112,7 @@ A few that have stayed with me:
 
 - *The Witness*, Jonathan Blow (2016)
 - *The Stanley Parable*, Davey Wreden and William Pugh (2013)
-- *Oblivion*, Bethesda Game Studios (2006)
+- *The Elder Scrolls IV: Oblivion*, Bethesda Game Studios (2006)
 - *Kingdom Hearts II*, Square Enix (2005)
 - *Limbo*, Playdead (2010)
 - *It Takes Two*, Hazelight Studios (2021)
