@@ -120,5 +120,6 @@ A few that have stayed with me:
 - *Battlefield 2*, DICE (2005)
 - *God of War II*, Santa Monica Studio (2007)
 - *Grand Theft Auto: San Andreas*, Rockstar North (2004)
+- *BioShock*, 2K Boston (2007)
 
 <!-- TODO(olmo): One line on why each stayed with you would make this list much more interesting. Add more over time. -->
