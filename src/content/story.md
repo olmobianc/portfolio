@@ -116,5 +116,8 @@ A few that have stayed with me:
 - *Kingdom Hearts II*, Square Enix (2005)
 - *Limbo*, Playdead (2010)
 - *It Takes Two*, Hazelight Studios (2021)
+- *Fallout 3*, Bethesda Game Studios (2008)
+- *Battlefield 2*, DICE (2005)
+- *God of War II*, Santa Monica Studio (2007)
 
 <!-- TODO(olmo): One line on why each stayed with you would make this list much more interesting. Add more over time. -->
