@@ -56,7 +56,7 @@ Sport has also been a constant throughout my life. From competitive football and
 
 I have quite a few interests outside of sport and work, ranging from philosophy and astronomy to mathematics and AI. I also love cinema, books and video games, particularly for their ability to tell compelling stories, explore the human condition and offer perspectives that extend well beyond fiction.
 
-## Books, films and video games
+## Books, movies and video games
 
 A few that have stayed with me:
 
@@ -76,7 +76,7 @@ A few that have stayed with me:
 - *Zero to One*, Peter Thiel with Blake Masters (2014)
 - *Meditations*, Marcus Aurelius (c. 170–180)
 
-### Films
+### Movies
 
 - *Interstellar*, Christopher Nolan (2014)
 - *Gattaca*, Andrew Niccol (1997)
