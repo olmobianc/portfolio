@@ -21,7 +21,7 @@ export const introduction: string[] = [
   "I'm a software engineer with over six years of experience building and deploying software for enterprise customers, usually working directly with the people who will use it.",
   "Most of my work sits where engineering meets the customer: technical discovery, solution architecture, product decisions and then the hands-on work of shipping it. Lately that has meant AI-powered applications, retrieval-augmented generation and taking products from zero to one.",
   "I'm a product geek at heart and an advocate of Jobs to be Done theory. I want to understand the how and why behind the products people use, so that what I build solves a real problem for the people using it.",
-  "Before Squiz I worked in digital product management at L'Oréal Luxe Italy, and before that as a front-end developer at Deloitte, both in Milan. Today, alongside Squiz, I'm building HobbyMate as its only founder and engineer.",
+  "Before Squiz I worked in digital product management at L'Oréal Luxe Italy, and before that as a front-end developer at Deloitte, both in Milan. Today, alongside Squiz, I'm building HobbyMate as its only founder and engineer, and HopIn, a weekly coffee club in Sydney.",
 ];
 
 export const hobbymate: Role = {
@@ -36,6 +36,18 @@ export const hobbymate: Role = {
     "I founded it and built it from zero to one on my own. That means owning the product vision, roadmap and go-to-market strategy as much as the solution architecture, the database design and the full-stack code, then deploying it, monitoring it in production and watching how people actually use it.",
   ],
   stack: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Mapbox GL", "Vercel"],
+};
+
+export const hopin: Role = {
+  company: "HopIn",
+  title: "Founder & Engineer",
+  start: "Dec 2026",
+  end: "Present",
+  location: "Sydney",
+  summary: [
+    "HopIn is a weekly coffee club I'm building in Sydney as founder and engineer: members accept a Wednesday invitation, are seated at a table of about four, and meet at a café for thirty minutes on Saturday.",
+  ],
+  stack: ["Next.js", "React", "TypeScript", "Playwright"],
 };
 
 export const roles: Role[] = [

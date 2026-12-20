@@ -1,5 +1,5 @@
 import { Experience } from "@/components/Experience";
-import { education, hobbymate, introduction, roles, toolkit } from "@/data/career";
+import { education, hobbymate, hopin, introduction, roles, toolkit } from "@/data/career";
 import { site } from "@/data/site";
 import { pageMetadata } from "@/lib/metadata";
 import styles from "./career.module.css";
@@ -28,6 +28,7 @@ export default function CareerPage() {
         <h2 id="building-title" className="section-title">
           Building
         </h2>
+        <Experience role={hopin} />
         <Experience role={hobbymate} />
       </section>
 
