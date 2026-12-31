@@ -3,6 +3,7 @@ import Image from "next/image";
 import styles from "./Gallery.module.css";
 
 export type Project = {
+  stack?: string[];
   focus?: string;
   shortTitle?: string;
   title: string;
@@ -12,10 +13,21 @@ export type Project = {
   icon?: boolean;
 };
 
+export function TechTags({ stack }: { stack?: string[] }) {
+  if (!stack?.length) return null;
+  return (
+    <ul aria-label="Technologies" className={styles.tags}>
+      {stack.map((name) => (
+        <li key={name}>{name}</li>
+      ))}
+    </ul>
+  );
+}
+
 export function Gallery({ projects }: { projects: Project[] }) {
   return (
     <div className={styles.grid}>
-      {projects.map(({ title, description, href, image, icon }) => (
+      {projects.map(({ title, description, href, image, icon, stack }) => (
         <a key={href} href={href} className={styles.card}>
           <div className={styles.preview}>
             <Image
@@ -40,6 +52,7 @@ export function Gallery({ projects }: { projects: Project[] }) {
           </div>
           <h2>{title}</h2>
           <p>{description}</p>
+          <TechTags stack={stack} />
         </a>
       ))}
     </div>

@@ -47,7 +47,7 @@ export const hopin: Role = {
   summary: [
     "HopIn is a weekly coffee club I'm building in Sydney as founder and engineer: members accept a Wednesday invitation, are seated at a table of about four, and meet at a café for thirty minutes on Saturday.",
   ],
-  stack: ["Next.js", "React", "TypeScript", "Playwright"],
+  stack: ["Next.js", "React", "TypeScript", "PostgreSQL", "Prisma", "Playwright"],
 };
 
 export const roles: Role[] = [
