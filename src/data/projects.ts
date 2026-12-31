@@ -23,7 +23,7 @@ export const games = [
   {
     title: "Evolution · The First Drop",
     shortTitle: "Evolution",
-    stack: ["TypeScript", "React", "WebGL 2"],
+    stack: ["TypeScript", "React", "Three.js", "WebGL 2"],
     description: "Explore an underwater world with a keyboard and WebGL 2.",
     href: "/evolution.html",
     image: "/images/evolution.webp",
