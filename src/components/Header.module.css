@@ -102,6 +102,7 @@
   transform: rotate(180deg);
 }
 .dropdown {
+  z-index: 1;
   position: absolute;
   top: 100%;
   right: 0;

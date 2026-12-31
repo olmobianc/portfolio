@@ -2,7 +2,7 @@ import { ArticleList } from "@/components/ArticleList";
 import { getPosts } from "@/lib/posts";
 import { pageMetadata } from "@/lib/metadata";
 
-const description = "Things I've been thinking about.";
+const description = "Essays, short notes and open questions about technology, philosophy and life. Some are finished, most are me thinking out loud.";
 export const metadata = pageMetadata({
   title: "Thoughts",
   description,
