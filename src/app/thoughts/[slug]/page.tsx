@@ -53,14 +53,14 @@ export default async function ArticlePage({ params }: Props) {
     <article>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLdString(jsonLd) }} />
       <p className={`meta ${styles.back}`}>
-        <Link href="/thoughts">← Thoughts</Link>
+        <Link href="/showcase/thoughts">← Thoughts</Link>
       </p>
       <header className={styles.header}>
         <h1>{post.title}</h1>
       </header>
       <div className="prose" dangerouslySetInnerHTML={{ __html: post.html }} />
       <footer className={`meta ${styles.footer}`}>
-        <Link href="/thoughts">← All thoughts</Link>
+        <Link href="/showcase/thoughts">← All thoughts</Link>
       </footer>
     </article>
   );

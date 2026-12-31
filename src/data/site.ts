@@ -29,7 +29,6 @@ export const site = {
   resumePath: null as string | null,
   nav: [
     { href: "/story", label: "Story" },
-    { href: "/thoughts", label: "Thoughts" },
     { href: "/career", label: "Career" },
   ],
   social: {

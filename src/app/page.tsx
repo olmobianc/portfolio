@@ -13,7 +13,12 @@ const sections = [
     description: "Where I come from, what drives me and who I'm becoming.",
   },
   {
-    href: "/thoughts",
+    href: "/showcase/overview",
+    title: "Showcase",
+    description: "Websites, games and experiments I've built.",
+  },
+  {
+    href: "/showcase/thoughts",
     title: "Thoughts",
     description: "Ideas, observations and questions about technology, philosophy and life.",
   },
@@ -49,7 +54,7 @@ export default function Home() {
           </p>
           <p>
             I currently work at <a href="https://www.squiz.net">Squiz</a>, building technology for enterprise and government
-            organisations, while independently building <a href="https://www.heyhobbymate.com">HobbyMate</a>.
+            organisations. Outside of work, I experiment with AI and build and ship my own products.
           </p>
           <p>
             This website is a place to share my story, document my thoughts and keep track of the things I&apos;ve

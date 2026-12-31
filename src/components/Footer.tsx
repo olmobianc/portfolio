@@ -22,7 +22,7 @@ export function Footer() {
             </li>
           </ul>
           <p>
-            © {new Date().getFullYear()} {site.name}
+            © 2027 {site.name}
           </p>
         </div>
       </Container>

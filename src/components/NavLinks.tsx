@@ -1,25 +1,14 @@
-"use client";
-
-// Client component only to mark the current section with aria-current.
 import Link from "next/link";
-import { usePathname } from "next/navigation";
-import { site } from "@/data/site";
-import styles from "./Header.module.css";
 
-export function NavLinks() {
-  const pathname = usePathname();
-  return (
-    <ul className={styles.nav}>
-      {site.nav.map(({ href, label }) => {
-        const current = pathname === href || pathname.startsWith(`${href}/`);
-        return (
-          <li key={href}>
-            <Link href={href} aria-current={current ? "page" : undefined}>
-              {label}
-            </Link>
-          </li>
-        );
-      })}
-    </ul>
-  );
+export function NavLinks({ path }: { path: string }) {
+  return ["Overview", "Websites", "Games", "Thoughts"].map((label) => {
+    const href = "/showcase/" + label.toLowerCase();
+    const active =
+      path === href || path.startsWith(href + "/") || (label === "Thoughts" && path.startsWith("/thoughts/"));
+    return (
+      <Link key={href} href={href} aria-current={active ? "page" : undefined}>
+        {label}
+      </Link>
+    );
+  });
 }

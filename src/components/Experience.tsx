@@ -16,10 +16,10 @@ function withLinks(text: string): ReactNode[] {
   });
 }
 
-export function Experience({ role, headingLevel = 3 }: { role: Role; headingLevel?: 2 | 3 }) {
+export function Experience({ role, id, headingLevel = 3 }: { role: Role; id?: string; headingLevel?: 2 | 3 }) {
   const Heading = `h${headingLevel}` as const;
   return (
-    <article className={styles.role}>
+    <article id={id} className={styles.role}>
       <header className={`entry-header ${styles.header}`}>
         <Heading className={styles.company}>
           {role.url ? <a href={role.url}>{role.company}</a> : role.company}

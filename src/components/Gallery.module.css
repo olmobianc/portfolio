@@ -1,0 +1,79 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 56px 20px;
+}
+.card {
+  text-decoration: none;
+  color: var(--text);
+}
+.preview {
+  position: relative;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  border-radius: 16px;
+  background: var(--hover);
+}
+.preview::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid color-mix(in srgb, var(--text) 22%, transparent);
+  border-radius: inherit;
+  pointer-events: none;
+}
+.preview img {
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+.preview img.icon {
+  object-fit: contain;
+  padding: 6%;
+  background: #eae5fb;
+}
+.preview span {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: #111;
+  background: #ffffffd9;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+.card:is(:hover, :focus-visible) img {
+  transform: scale(1.025);
+}
+.card:is(:hover, :focus-visible) span {
+  background: white;
+  transform: translate(1px, -1px);
+}
+.card h2 {
+  margin: 16px 0 4px;
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+}
+.card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.5;
+}
+@media (max-width: 699px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .preview span {
+    right: 12px;
+    bottom: 12px;
+    width: 34px;
+    height: 34px;
+  }
+}

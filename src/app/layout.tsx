@@ -1,17 +1,10 @@
 import type { Metadata, Viewport } from "next";
-import { Source_Serif_4 } from "next/font/google";
+
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Container } from "@/components/Container";
 import { site } from "@/data/site";
 import "./globals.css";
-
-const serif = Source_Serif_4({
-  subsets: ["latin"],
-  style: ["normal", "italic"],
-  display: "swap",
-  variable: "--font-source-serif",
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -45,7 +38,7 @@ const themeScript = `try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={serif.variable} suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <head>
         {/* Apply the saved or system theme before the first paint, so the page never flashes. */}
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
