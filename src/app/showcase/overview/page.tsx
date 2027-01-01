@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { TechTags, type Project } from "@/components/Gallery";
+import type { Project } from "@/components/Gallery";
 import { games, websites } from "@/data/projects";
 import { pageMetadata } from "@/lib/metadata";
 import styles from "./overview.module.css";
@@ -20,38 +20,32 @@ export default function Overview() {
         <h1>Showcase</h1>
         <p>{description}</p>
       </header>
-      <div className={styles.grid}>
-        {projects.map(
-          ({ href, title, shortTitle, image, icon, focus, stack }) => (
-            <div key={href}>
-              <a className={styles.card} href={href} aria-label={title}>
+      <ul className={styles.grid}>
+        {projects.map(({ href, title, shortTitle, kind, image, cover, icon }) => (
+          <li key={href}>
+            <a className={styles.card} href={href}>
+              <span className={styles.art}>
                 <Image
-                  src={image}
+                  src={cover ?? image}
                   alt=""
                   fill
-                  style={{ objectPosition: focus }}
                   className={icon ? styles.icon : undefined}
-                  sizes="(max-width: 699px) 100vw, (max-width: 1296px) 30vw, 387px"
+                  sizes="(max-width: 599px) calc(100vw - 48px), 211px"
                 />
-                <h2>{shortTitle ?? title}</h2>
-                <span aria-hidden="true">
-                  <svg
-                    width="20"
-                    height="20"
-                    viewBox="0 0 20 20"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.6"
-                  >
+                <span className={styles.caption}>
+                  <span className={styles.kind}>{kind}</span>
+                  <span className={styles.title}>{shortTitle ?? title}</span>
+                </span>
+                <span className={styles.arrow} aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.6">
                     <path d="M3 10h14m-6-6 6 6-6 6" />
                   </svg>
                 </span>
-              </a>
-              <TechTags stack={stack} />
-            </div>
-          ),
-        )}
-      </div>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
     </>
   );
 }

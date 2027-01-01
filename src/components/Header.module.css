@@ -87,14 +87,6 @@
 .dropdown a:hover {
   background: var(--hover);
 }
-.secondary {
-  display: flex;
-  font: 400 14px/20px var(--font-sans);
-  border-bottom: 1px solid var(--rule);
-}
-.secondary a {
-  text-decoration: none;
-}
 .menu svg {
   transition: transform 0.16s;
 }
@@ -125,17 +117,24 @@
   opacity: 1;
   transform: none;
 }
+.stacked {
+  padding-bottom: var(--space-2);
+  border-bottom: 0;
+}
+/* Showcase sub-navigation: a second tier inside the same column, so the
+   header still ends on a single hairline aligned with the footer's. */
 .secondary {
-  height: 48px;
-  justify-content: center;
-  gap: clamp(12px, 5vw, 24px);
+  display: flex;
+  gap: var(--space-4);
+  border-bottom: 1px solid var(--rule);
+  font: 400 0.875rem/1.25rem var(--font-sans);
 }
 .secondary a {
-  display: grid;
-  align-items: center;
-  height: 100%;
   position: relative;
+  padding: var(--space-2) 0 0.75rem;
   color: var(--muted);
+  text-decoration: none;
+  white-space: nowrap;
 }
 .secondary a:is(:hover, [aria-current]) {
   color: var(--text);

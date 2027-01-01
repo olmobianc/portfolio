@@ -1,15 +1,18 @@
+import type { Project } from "@/components/Gallery";
 import { hopin, hobbymate } from "./career";
 
-export const websites = [
+export const websites: Project[] = [
   {
+    kind: "Website",
     title: hopin.company,
     stack: hopin.stack,
-    focus: "94% center",
+    cover: "/images/hopin-cover.webp",
     description: "A weekly coffee club for meeting people in Sydney.",
     href: "/showcase/websites/hopin",
     image: "/images/hopin.webp",
   },
   {
+    kind: "Website",
     title: hobbymate.company,
     stack: hobbymate.stack,
     description: "Find people nearby to learn from and share your skills with.",
@@ -19,8 +22,9 @@ export const websites = [
   },
 ];
 
-export const games = [
+export const games: Project[] = [
   {
+    kind: "Game",
     title: "Evolution · The First Drop",
     shortTitle: "Evolution",
     stack: ["TypeScript", "React", "Three.js", "WebGL 2"],

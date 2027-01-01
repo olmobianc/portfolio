@@ -426,15 +426,8 @@ html {
   font-size: clamp(17px, 2vw, 20px);
   line-height: 1.5;
 }
-main > .container:has(.showcase) {
-  max-width: 1296px;
-  padding-inline: clamp(20px, 4vw, 48px);
-}
 .showcase .page-header {
   margin-bottom: clamp(36px, 4vw, 48px);
-}
-.showcase ol {
-  max-width: 48rem;
 }
 @media (prefers-reduced-motion: reduce) {
   *,
@@ -443,4 +436,8 @@ main > .container:has(.showcase) {
     transition: none !important;
     animation: none !important;
   }
+}
+.showcase .page-figure img {
+  border-radius: 14px;
+  box-shadow: 0 0 0 1px var(--rule);
 }

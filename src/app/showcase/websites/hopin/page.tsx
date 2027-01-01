@@ -24,7 +24,7 @@ export default function HopInPage() {
         <Image
           src={preview}
           alt="HopIn’s coffee club homepage"
-          sizes="(min-width: 1296px) 1200px, 92vw"
+          sizes="(max-width: 719px) calc(100vw - 48px), 672px"
         />
       </figure>
     </article>

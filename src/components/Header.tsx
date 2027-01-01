@@ -31,7 +31,7 @@ function Navigation({ path }: { path: string }) {
   return (
     <header className={styles.header}>
       <Container>
-        <div className={styles.inner}>
+        <div className={active ? `${styles.inner} ${styles.stacked}` : styles.inner}>
           <Link href="/" className={styles.name}>
             {site.name}
           </Link>
@@ -110,12 +110,12 @@ function Navigation({ path }: { path: string }) {
             <ThemeToggle />
           </div>
         </div>
+        {active && (
+          <nav className={styles.secondary} aria-label="Showcase">
+            <NavLinks path={path} />
+          </nav>
+        )}
       </Container>
-      {active && (
-        <nav className={styles.secondary} aria-label="Showcase">
-          <NavLinks path={path} />
-        </nav>
-      )}
     </header>
   );
 }

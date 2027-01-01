@@ -7,6 +7,10 @@
   text-decoration: none;
   color: var(--text);
 }
+/* A lone project takes the full column rather than leaving half of it empty. */
+.card:only-child {
+  grid-column: 1 / -1;
+}
 .preview {
   position: relative;
   aspect-ratio: 16/9;

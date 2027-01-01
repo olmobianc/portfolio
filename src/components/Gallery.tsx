@@ -3,8 +3,10 @@ import Image from "next/image";
 import styles from "./Gallery.module.css";
 
 export type Project = {
+  kind: "Website" | "Game";
   stack?: string[];
-  focus?: string;
+  /** Tighter artwork for the portrait cards on the Showcase overview. */
+  cover?: string;
   shortTitle?: string;
   title: string;
   description: string;
@@ -35,7 +37,11 @@ export function Gallery({ projects }: { projects: Project[] }) {
               alt=""
               fill
               className={icon ? styles.icon : undefined}
-              sizes="(max-width: 699px) 100vw, (max-width: 1280px) 46vw, 582px"
+              sizes={
+                projects.length === 1
+                  ? "(max-width: 719px) calc(100vw - 48px), 672px"
+                  : "(max-width: 699px) calc(100vw - 48px), 326px"
+              }
             />
             <span aria-hidden="true">
               <svg
